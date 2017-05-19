@@ -204,3 +204,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Correct typo in the error message shown when validation fails
