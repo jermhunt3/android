@@ -172,3 +172,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Fix the memory leak in the long-running worker process
+
+# Implement a small in-memory cache for the config to avoid re-reading

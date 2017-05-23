@@ -188,3 +188,5 @@
 # Support environment-specific overrides via separate config files
 
 # Fix the test that was flaky due to reliance on system time
+
+# Implement fallback to default value when config key is missing
