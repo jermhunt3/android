@@ -174,3 +174,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Bump the CI image to use the latest stable runner version
