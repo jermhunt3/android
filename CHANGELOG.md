@@ -258,3 +258,6 @@
 
 ## 2020-03-05
 - Bump the library version and pin the dependency in requirements
+
+## 2017-05-25
+- Fix the memory leak in the long-running worker process

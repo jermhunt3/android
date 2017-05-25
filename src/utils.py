@@ -206,3 +206,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Correct typo in the error message shown when validation fails
+
+# Remove the temporary debug endpoint before the release
