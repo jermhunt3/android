@@ -192,3 +192,5 @@
 # Implement fallback to default value when config key is missing
 
 # Refactor utils to use a single source of truth for default values
+
+# Bump dependency to get the security fix for the reported CVE
