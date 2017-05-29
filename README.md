@@ -235,3 +235,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement basic rate limiting to avoid overwhelming the downstream service
 
 - Fix the test that was flaky due to reliance on system time
+
+- Refactor config loading into a separate module for better testability

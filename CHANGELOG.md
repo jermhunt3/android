@@ -261,3 +261,6 @@
 
 ## 2017-05-25
 - Fix the memory leak in the long-running worker process
+
+## 2017-05-29
+- Clean up unused imports and fix formatting to match the project style guide
