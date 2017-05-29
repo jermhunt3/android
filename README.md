@@ -237,3 +237,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the test that was flaky due to reliance on system time
 
 - Refactor config loading into a separate module for better testability
+
+- Implement fallback to default value when config key is missing
