@@ -168,3 +168,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Update the contributing guide with the new review process
