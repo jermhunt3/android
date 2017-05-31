@@ -170,3 +170,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Adjust timeout and retry settings based on production observations
+
+# Update dependencies and resolve compatibility warning from pytest
