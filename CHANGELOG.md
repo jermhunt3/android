@@ -264,3 +264,6 @@
 
 ## 2017-05-29
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2017-06-02
+- Remove redundant check that was already covered by the validator
