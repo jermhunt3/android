@@ -206,3 +206,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Clean up the TODO comments that were already addressed
+
+# Simplify the dependency injection so it's easier to mock in tests
