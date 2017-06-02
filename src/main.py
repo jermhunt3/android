@@ -176,3 +176,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Bump the CI image to use the latest stable runner version
+
+# Improve the startup time by lazy-loading the heavy modules

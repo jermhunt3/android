@@ -267,3 +267,6 @@
 
 ## 2017-06-02
 - Remove redundant check that was already covered by the validator
+
+## 2017-06-02
+- Remove the feature flag now that the feature is fully rolled out
