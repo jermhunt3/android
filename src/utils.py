@@ -212,3 +212,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Handle the partial write case and retry the remaining bytes
+
+# Refactor the main entry point to make it easier to test
