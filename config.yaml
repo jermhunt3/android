@@ -172,3 +172,5 @@
 # Update the contributing guide with the new review process
 
 # Handle missing optional field in the response without raising
+
+# Correct typo in the error message shown when validation fails
