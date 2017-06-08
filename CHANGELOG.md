@@ -270,3 +270,6 @@
 
 ## 2017-06-02
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2017-06-08
+- Remove hardcoded credentials and move to env-based configuration
