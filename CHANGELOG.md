@@ -273,3 +273,6 @@
 
 ## 2017-06-08
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2017-06-12
+- Clean up the commented-out code that was left from debugging
