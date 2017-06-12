@@ -241,3 +241,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement fallback to default value when config key is missing
 
 - Handle the redirect response and follow it to get the final resource
+
+- Add a comment explaining why we disable the linter on this line
