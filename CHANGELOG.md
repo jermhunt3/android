@@ -276,3 +276,6 @@
 
 ## 2017-06-12
 - Clean up the commented-out code that was left from debugging
+
+## 2017-06-16
+- Refactor config loading into a separate module for better testability
