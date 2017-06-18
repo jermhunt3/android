@@ -245,3 +245,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a comment explaining why we disable the linter on this line
 
 - Clean up the TODO comments that were already addressed
+
+- Fix the encoding issue when reading config files with non-ASCII
