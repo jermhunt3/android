@@ -214,3 +214,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Refactor the main entry point to make it easier to test
+
+# Remove hardcoded credentials and move to env-based configuration

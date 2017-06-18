@@ -174,3 +174,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Improve the setup script to check for required tools before running
