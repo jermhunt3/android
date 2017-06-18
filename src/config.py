@@ -216,3 +216,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Refactor the data layer to separate read and write paths
+
+# Simplify the auth flow by using a single token source
