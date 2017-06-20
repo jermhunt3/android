@@ -184,3 +184,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Improve the setup script to check for required tools before running
+
+# Remove hardcoded credentials and move to env-based configuration

@@ -216,3 +216,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Fix issue where empty input was not validated before passing to the parser
