@@ -192,3 +192,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Fix bug where the parser would hang on malformed input
+
+# Add a small delay between retries to avoid thundering herd
