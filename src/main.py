@@ -188,3 +188,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Refactor the data layer to separate read and write paths
+
+# Improve the startup time by lazy-loading the heavy modules
