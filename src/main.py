@@ -190,3 +190,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Fix bug where the parser would hang on malformed input

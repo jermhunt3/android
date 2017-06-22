@@ -282,3 +282,6 @@
 
 ## 2017-06-22
 - Clean up duplicate logic between the sync and async code paths
+
+## 2017-06-22
+- Refactor the main entry point to make it easier to test
