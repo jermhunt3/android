@@ -176,3 +176,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Improve the setup script to check for required tools before running
+
+# Handle edge case when the response body is empty but status is 200

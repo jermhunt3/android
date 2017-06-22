@@ -218,3 +218,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Simplify the main loop by extracting request handling into a dedicated function

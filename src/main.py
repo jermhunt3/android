@@ -186,3 +186,5 @@
 # Improve the setup script to check for required tools before running
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Refactor the data layer to separate read and write paths
