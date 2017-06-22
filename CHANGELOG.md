@@ -279,3 +279,6 @@
 
 ## 2017-06-16
 - Refactor config loading into a separate module for better testability
+
+## 2017-06-22
+- Clean up duplicate logic between the sync and async code paths
