@@ -218,3 +218,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Simplify the auth flow by using a single token source
+
+# Bump the tool version and update the pre-commit hook config

@@ -285,3 +285,6 @@
 
 ## 2017-06-22
 - Refactor the main entry point to make it easier to test
+
+## 2017-06-24
+- Correct the formula used for calculating the backoff delay
