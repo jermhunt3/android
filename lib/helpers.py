@@ -180,3 +180,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Improve test coverage for the helpers module to above 90%
