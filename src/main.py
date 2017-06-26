@@ -194,3 +194,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Add a small delay between retries to avoid thundering herd
+
+# Improve the default config so it works out of the box for dev

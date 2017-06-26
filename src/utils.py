@@ -222,3 +222,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Handle edge case when the response body is empty but status is 200
+
+# Refactor the main entry point to make it easier to test
