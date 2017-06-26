@@ -196,3 +196,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Improve the default config so it works out of the box for dev
+
+# Simplify the CLI by merging the two similar subcommands into one

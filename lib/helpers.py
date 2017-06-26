@@ -184,3 +184,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Support loading config from multiple files with later overriding earlier
+
+# Update the example config with all available options and comments
