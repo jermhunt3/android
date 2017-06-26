@@ -288,3 +288,6 @@
 
 ## 2017-06-24
 - Correct the formula used for calculating the backoff delay
+
+## 2017-06-26
+- Adjust the default concurrency limit based on load test results

@@ -247,3 +247,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the TODO comments that were already addressed
 
 - Fix the encoding issue when reading config files with non-ASCII
+
+- Improve the default config so it works out of the box for dev
