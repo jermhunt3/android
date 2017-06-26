@@ -249,3 +249,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the encoding issue when reading config files with non-ASCII
 
 - Improve the default config so it works out of the box for dev
+
+- Remove obsolete workaround now that the upstream bug is fixed
