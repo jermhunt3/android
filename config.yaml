@@ -180,3 +180,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Refactor the main entry point to make it easier to test
+
+# Handle the redirect response and follow it to get the final resource
