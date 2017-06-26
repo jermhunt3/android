@@ -251,3 +251,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the default config so it works out of the box for dev
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Clean up the formatting and run the linter on the changed files
