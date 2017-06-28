@@ -222,3 +222,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Bump the CI image to use the latest stable runner version
+
+# Clean up debug print statements before the release
