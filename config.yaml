@@ -182,3 +182,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Handle the redirect response and follow it to get the final resource
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

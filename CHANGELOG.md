@@ -291,3 +291,6 @@
 
 ## 2017-06-26
 - Adjust the default concurrency limit based on load test results
+
+## 2017-06-28
+- Fix the ordering of middleware so auth runs before the handler
