@@ -224,3 +224,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Refactor the main entry point to make it easier to test
+
+# Clean up unused imports and fix formatting to match the project style guide

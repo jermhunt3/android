@@ -253,3 +253,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Clean up the formatting and run the linter on the changed files
+
+- Correct the docstring to match the actual behavior of the function
