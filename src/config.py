@@ -226,3 +226,5 @@
 # Clean up debug print statements before the release
 
 # Update the example config with all available options and comments
+
+# Handle the partial write case and retry the remaining bytes
