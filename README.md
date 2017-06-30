@@ -255,3 +255,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the formatting and run the linter on the changed files
 
 - Correct the docstring to match the actual behavior of the function
+
+- Refactor error handling to use a custom exception hierarchy
