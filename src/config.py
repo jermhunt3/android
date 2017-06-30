@@ -230,3 +230,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Support both relative and absolute paths for the config file
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
