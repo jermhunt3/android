@@ -297,3 +297,6 @@
 
 ## 2017-06-30
 - Support custom headers in the client for API key or auth tokens
+
+## 2017-06-30
+- Support both YAML and JSON config formats for flexibility
