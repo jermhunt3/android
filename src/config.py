@@ -224,3 +224,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Clean up debug print statements before the release
+
+# Update the example config with all available options and comments
