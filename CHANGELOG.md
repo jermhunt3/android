@@ -294,3 +294,6 @@
 
 ## 2017-06-28
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2017-06-30
+- Support custom headers in the client for API key or auth tokens
