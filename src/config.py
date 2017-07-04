@@ -232,3 +232,5 @@
 # Support both relative and absolute paths for the config file
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Support config reload without restart via SIGHUP or file watch

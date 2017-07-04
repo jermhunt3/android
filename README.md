@@ -257,3 +257,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the docstring to match the actual behavior of the function
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Bump the version and tag the release in the repo
