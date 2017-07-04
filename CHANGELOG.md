@@ -300,3 +300,6 @@
 
 ## 2017-06-30
 - Support both YAML and JSON config formats for flexibility
+
+## 2017-07-04
+- Update dependencies and resolve compatibility warning from pytest
