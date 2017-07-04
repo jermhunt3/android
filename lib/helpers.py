@@ -186,3 +186,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Update the example config with all available options and comments
+
+# Correct typo in the error message shown when validation fails

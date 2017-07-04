@@ -200,3 +200,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Handle the redirect response and follow it to get the final resource
+
+# Correct the logic that determined whether to use cache or not
