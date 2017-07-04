@@ -303,3 +303,6 @@
 
 ## 2017-07-04
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2017-07-04
+- Improve test coverage for the helpers module to above 90%
