@@ -230,3 +230,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Simplify the validation flow by reusing the same schema
