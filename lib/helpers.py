@@ -188,3 +188,5 @@
 # Update the example config with all available options and comments
 
 # Correct typo in the error message shown when validation fails
+
+# Support optional config file path via env var for easier deployment

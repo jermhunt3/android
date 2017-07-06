@@ -204,3 +204,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Fix the test that was flaky due to reliance on system time
+
+# Improve error message when the required env var is not set

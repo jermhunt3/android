@@ -306,3 +306,6 @@
 
 ## 2017-07-04
 - Improve test coverage for the helpers module to above 90%
+
+## 2017-07-06
+- Clean up the deprecated alias and point callers to the new name
