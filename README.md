@@ -263,3 +263,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the deprecated wrapper and use the library API directly
 
 - Support both YAML and JSON config formats for flexibility
+
+- Implement retry logic for the API client when the remote returns 5xx
