@@ -261,3 +261,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the version and tag the release in the repo
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Support both YAML and JSON config formats for flexibility

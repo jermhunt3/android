@@ -234,3 +234,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Improve the startup time by lazy-loading the heavy modules
