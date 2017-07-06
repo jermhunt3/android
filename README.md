@@ -259,3 +259,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor error handling to use a custom exception hierarchy
 
 - Bump the version and tag the release in the repo
+
+- Remove the deprecated wrapper and use the library API directly
