@@ -265,3 +265,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support both YAML and JSON config formats for flexibility
 
 - Implement retry logic for the API client when the remote returns 5xx
+
+- Adjust the threshold so we only log when it's actually an issue
