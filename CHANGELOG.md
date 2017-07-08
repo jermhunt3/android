@@ -309,3 +309,6 @@
 
 ## 2017-07-06
 - Clean up the deprecated alias and point callers to the new name
+
+## 2017-07-08
+- Handle edge case when the response body is empty but status is 200
