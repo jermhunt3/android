@@ -267,3 +267,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Adjust the threshold so we only log when it's actually an issue
+
+- Bump the version and tag the release in the repo

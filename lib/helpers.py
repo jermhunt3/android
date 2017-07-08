@@ -192,3 +192,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Update the deployment docs with the new environment variables
+
+# Clean up the formatting and run the linter on the changed files
