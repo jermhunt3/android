@@ -269,3 +269,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the threshold so we only log when it's actually an issue
 
 - Bump the version and tag the release in the repo
+
+- Remove the experimental feature that didn't make it into the release
