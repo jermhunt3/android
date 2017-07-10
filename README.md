@@ -273,3 +273,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the experimental feature that didn't make it into the release
 
 - Fix bug where the parser would hang on malformed input
+
+- Remove obsolete workaround now that the upstream bug is fixed
