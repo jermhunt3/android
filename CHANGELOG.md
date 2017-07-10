@@ -315,3 +315,6 @@
 
 ## 2017-07-10
 - Support both YAML and JSON config formats for flexibility
+
+## 2017-07-10
+- Add a note in the README about the breaking change in 2.0

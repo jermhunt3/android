@@ -196,3 +196,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Add integration tests for the new export endpoint
+
+# Implement proper backoff with jitter for the retry logic
