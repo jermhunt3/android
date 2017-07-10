@@ -271,3 +271,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the version and tag the release in the repo
 
 - Remove the experimental feature that didn't make it into the release
+
+- Fix bug where the parser would hang on malformed input
