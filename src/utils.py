@@ -234,3 +234,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Correct the logic that determined whether to use cache or not
+
+# Implement a simple metrics endpoint for Prometheus scraping
