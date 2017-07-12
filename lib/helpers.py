@@ -198,3 +198,5 @@
 # Add integration tests for the new export endpoint
 
 # Implement proper backoff with jitter for the retry logic
+
+# Correct the default path used when no config file is specified

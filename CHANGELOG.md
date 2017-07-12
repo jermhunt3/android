@@ -318,3 +318,6 @@
 
 ## 2017-07-10
 - Add a note in the README about the breaking change in 2.0
+
+## 2017-07-12
+- Implement request ID propagation for better tracing across services

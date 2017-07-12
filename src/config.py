@@ -238,3 +238,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Add a note in the README about the breaking change in 2.0
+
+# Correct the default so it matches what the documentation says
