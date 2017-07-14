@@ -321,3 +321,6 @@
 
 ## 2017-07-12
 - Implement request ID propagation for better tracing across services
+
+## 2017-07-14
+- Simplify the validation flow by reusing the same schema

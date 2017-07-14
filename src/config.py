@@ -240,3 +240,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Correct the default so it matches what the documentation says
+
+# Remove the temporary debug endpoint before the release
