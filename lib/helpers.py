@@ -200,3 +200,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Correct the default path used when no config file is specified
+
+# Simplify the auth flow by using a single token source
