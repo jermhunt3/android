@@ -327,3 +327,6 @@
 
 ## 2017-07-14
 - Add integration tests for the new export endpoint
+
+## 2017-07-14
+- Fix the test that was flaky due to reliance on system time
