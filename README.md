@@ -277,3 +277,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Implement retry logic for the API client when the remote returns 5xx
+
+- Refactor error handling to use a custom exception hierarchy

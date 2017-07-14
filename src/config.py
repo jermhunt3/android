@@ -244,3 +244,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Clean up leftover code from the previous implementation
