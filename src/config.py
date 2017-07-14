@@ -242,3 +242,5 @@
 # Correct the default so it matches what the documentation says
 
 # Remove the temporary debug endpoint before the release
+
+# Adjust the threshold so we only log when it's actually an issue

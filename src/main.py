@@ -210,3 +210,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Clean up the TODO comments that were already addressed
+
+# Refactor error handling to use a custom exception hierarchy

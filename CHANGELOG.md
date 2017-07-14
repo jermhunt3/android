@@ -324,3 +324,6 @@
 
 ## 2017-07-14
 - Simplify the validation flow by reusing the same schema
+
+## 2017-07-14
+- Add integration tests for the new export endpoint
