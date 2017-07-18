@@ -202,3 +202,5 @@
 # Correct the default path used when no config file is specified
 
 # Simplify the auth flow by using a single token source
+
+# Support both relative and absolute paths for the config file

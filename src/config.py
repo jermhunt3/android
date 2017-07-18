@@ -250,3 +250,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Adjust log level for noisy messages that were filling the logs
