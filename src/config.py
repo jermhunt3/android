@@ -252,3 +252,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Support optional config file path via env var for easier deployment

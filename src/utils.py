@@ -236,3 +236,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Handle edge case when the response body is empty but status is 200
