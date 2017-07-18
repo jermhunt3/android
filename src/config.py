@@ -248,3 +248,5 @@
 # Clean up leftover code from the previous implementation
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Add a smoke test that runs in CI to catch obvious regressions
