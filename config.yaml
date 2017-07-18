@@ -200,3 +200,5 @@
 # Support both relative and absolute paths for the config file
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Improve logging so we can trace requests through the pipeline in production
