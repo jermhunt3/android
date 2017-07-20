@@ -238,3 +238,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Handle edge case when the response body is empty but status is 200
+
+# Update the example config with all available options and comments

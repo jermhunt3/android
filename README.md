@@ -281,3 +281,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor error handling to use a custom exception hierarchy
 
 - Correct the comparison that was using the wrong operator
+
+- Handle the partial write case and retry the remaining bytes
