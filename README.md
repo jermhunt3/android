@@ -283,3 +283,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the comparison that was using the wrong operator
 
 - Handle the partial write case and retry the remaining bytes
+
+- Handle connection reset by the peer without crashing the worker
