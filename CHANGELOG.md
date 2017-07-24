@@ -333,3 +333,6 @@
 
 ## 2017-07-20
 - Update the license file and add the new third-party notices
+
+## 2017-07-24
+- Adjust buffer size for the stream reader to reduce memory usage

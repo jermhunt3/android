@@ -202,3 +202,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Fix the encoding issue when reading config files with non-ASCII
