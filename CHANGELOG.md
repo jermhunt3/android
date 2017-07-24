@@ -339,3 +339,6 @@
 
 ## 2017-07-24
 - Refactor utils to use a single source of truth for default values
+
+## 2017-07-24
+- Implement basic rate limiting to avoid overwhelming the downstream service

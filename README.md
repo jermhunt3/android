@@ -285,3 +285,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the partial write case and retry the remaining bytes
 
 - Handle connection reset by the peer without crashing the worker
+
+- Handle the case when the external service returns an empty list

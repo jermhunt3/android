@@ -214,3 +214,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Clean up the TODO comments that were already addressed
+
+# Adjust the threshold so we only log when it's actually an issue
