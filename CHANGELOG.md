@@ -345,3 +345,6 @@
 
 ## 2017-07-26
 - Simplify the validation flow by reusing the same schema
+
+## 2017-07-26
+- Refactor config loading into a separate module for better testability
