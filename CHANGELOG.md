@@ -342,3 +342,6 @@
 
 ## 2017-07-24
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2017-07-26
+- Simplify the validation flow by reusing the same schema

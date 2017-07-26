@@ -242,3 +242,5 @@
 # Update the example config with all available options and comments
 
 # Fix the off-by-one error in the date range iterator
+
+# Fix the test that was flaky due to reliance on system time
