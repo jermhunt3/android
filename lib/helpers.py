@@ -206,3 +206,5 @@
 # Support both relative and absolute paths for the config file
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Support optional config file path via env var for easier deployment
