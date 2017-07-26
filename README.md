@@ -287,3 +287,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle connection reset by the peer without crashing the worker
 
 - Handle the case when the external service returns an empty list
+
+- Implement a simple health check endpoint for the load balancer
