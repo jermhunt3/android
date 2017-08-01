@@ -208,3 +208,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Support optional config file path via env var for easier deployment
+
+# Add a small delay between retries to avoid thundering herd
