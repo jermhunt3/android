@@ -348,3 +348,6 @@
 
 ## 2017-07-26
 - Refactor config loading into a separate module for better testability
+
+## 2017-08-01
+- Simplify the build script by using the same steps for dev and prod
