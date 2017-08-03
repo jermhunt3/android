@@ -210,3 +210,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Add a small delay between retries to avoid thundering herd
+
+# Handle missing optional field in the response without raising

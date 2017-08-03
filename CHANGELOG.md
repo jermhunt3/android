@@ -351,3 +351,6 @@
 
 ## 2017-08-01
 - Simplify the build script by using the same steps for dev and prod
+
+## 2017-08-03
+- Remove obsolete workaround now that the upstream bug is fixed
