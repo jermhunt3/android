@@ -289,3 +289,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the case when the external service returns an empty list
 
 - Implement a simple health check endpoint for the load balancer
+
+- Bump minimum Python version to 3.10 and update type hints accordingly

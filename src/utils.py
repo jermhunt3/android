@@ -246,3 +246,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Refactor config loading into a separate module for better testability
+
+# Adjust default timeout value to prevent premature connection drops
