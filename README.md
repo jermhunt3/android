@@ -291,3 +291,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a simple health check endpoint for the load balancer
 
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+- Correct the timestamp format to use ISO 8601 for consistency
