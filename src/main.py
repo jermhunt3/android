@@ -220,3 +220,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Support passing options through the config file as well as CLI
