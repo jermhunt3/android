@@ -210,3 +210,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Update the deployment docs with the new environment variables

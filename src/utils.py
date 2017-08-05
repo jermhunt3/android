@@ -248,3 +248,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Correct typo in the error message shown when validation fails
