@@ -293,3 +293,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump minimum Python version to 3.10 and update type hints accordingly
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Adjust log level for noisy messages that were filling the logs
