@@ -254,3 +254,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Support optional config file path via env var for easier deployment
+
+# Improve the default config so it works out of the box for dev
