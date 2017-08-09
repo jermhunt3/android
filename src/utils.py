@@ -250,3 +250,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Correct typo in the error message shown when validation fails
+
+# Fix incorrect type hint that was causing mypy to fail in CI

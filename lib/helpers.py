@@ -214,3 +214,5 @@
 # Handle missing optional field in the response without raising
 
 # Refactor config loading into a separate module for better testability
+
+# Adjust the threshold so we only log when it's actually an issue
