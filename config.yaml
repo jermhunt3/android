@@ -212,3 +212,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Update the deployment docs with the new environment variables
+
+# Improve the default config so it works out of the box for dev
