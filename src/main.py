@@ -224,3 +224,5 @@
 # Support passing options through the config file as well as CLI
 
 # Fix race condition in the cache that could return stale data under load
+
+# Adjust the pool size to match the actual concurrency we need

@@ -354,3 +354,6 @@
 
 ## 2017-08-03
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2017-08-11
+- Correct the formula used for calculating the backoff delay
