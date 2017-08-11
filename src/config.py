@@ -256,3 +256,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Improve the default config so it works out of the box for dev
+
+# Simplify error messages so they are actionable for the end user
