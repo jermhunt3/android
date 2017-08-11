@@ -357,3 +357,6 @@
 
 ## 2017-08-11
 - Correct the formula used for calculating the backoff delay
+
+## 2017-08-11
+- Simplify the config merge logic so overrides are predictable
