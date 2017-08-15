@@ -360,3 +360,6 @@
 
 ## 2017-08-11
 - Simplify the config merge logic so overrides are predictable
+
+## 2017-08-15
+- Implement a simple metrics endpoint for Prometheus scraping
