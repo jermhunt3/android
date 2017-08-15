@@ -299,3 +299,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the startup time by lazy-loading the heavy modules
 
 - Handle the case when the external service returns an empty list
+
+- Simplify the config merge logic so overrides are predictable
