@@ -301,3 +301,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the case when the external service returns an empty list
 
 - Simplify the config merge logic so overrides are predictable
+
+- Adjust buffer size for the stream reader to reduce memory usage
