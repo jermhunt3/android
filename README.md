@@ -297,3 +297,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust log level for noisy messages that were filling the logs
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Handle the case when the external service returns an empty list
