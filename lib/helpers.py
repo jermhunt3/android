@@ -218,3 +218,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Update the changelog with the fixes included in this release
+
+# Update the license file and add the new third-party notices
