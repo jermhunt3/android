@@ -230,3 +230,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Fix the ordering of middleware so auth runs before the handler

@@ -252,3 +252,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Correct the default value for the feature flag in production
