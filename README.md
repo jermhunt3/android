@@ -305,3 +305,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Correct the docstring to match the actual behavior of the function
+
+- Implement a simple metrics endpoint for Prometheus scraping

@@ -232,3 +232,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Add a comment explaining why we disable the linter on this line
