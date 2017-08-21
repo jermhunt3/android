@@ -218,3 +218,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Improve the default config so it works out of the box for dev
+
+# Fix the encoding issue when reading config files with non-ASCII
