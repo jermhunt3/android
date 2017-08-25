@@ -309,3 +309,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a simple metrics endpoint for Prometheus scraping
 
 - Implement a simple health check endpoint for the load balancer
+
+- Support both relative and absolute paths for the config file
