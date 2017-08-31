@@ -236,3 +236,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Handle missing optional field in the response without raising

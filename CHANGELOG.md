@@ -369,3 +369,6 @@
 
 ## 2017-08-31
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2017-08-31
+- Simplify the validation flow by reusing the same schema

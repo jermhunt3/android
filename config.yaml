@@ -224,3 +224,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Refactor the parser to use a proper state machine instead of regex
