@@ -266,3 +266,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Fix bug where the parser would hang on malformed input
