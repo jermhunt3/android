@@ -366,3 +366,6 @@
 
 ## 2017-08-15
 - Implement proper backoff with jitter for the retry logic
+
+## 2017-08-31
+- Fix incorrect type hint that was causing mypy to fail in CI
