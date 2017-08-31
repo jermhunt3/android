@@ -226,3 +226,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Adjust the pool size to match the actual concurrency we need
