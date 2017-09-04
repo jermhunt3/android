@@ -268,3 +268,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Fix bug where the parser would hang on malformed input
+
+# Remove the temporary debug endpoint before the release

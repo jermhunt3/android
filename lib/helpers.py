@@ -228,3 +228,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Correct the formula used for calculating the backoff delay
