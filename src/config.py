@@ -270,3 +270,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Remove the temporary debug endpoint before the release
+
+# Update the deployment docs with the new environment variables

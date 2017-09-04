@@ -260,3 +260,5 @@
 # Correct the default value for the feature flag in production
 
 # Adjust timeout and retry settings based on production observations
+
+# Simplify the main loop by extracting request handling into a dedicated function
