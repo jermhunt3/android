@@ -375,3 +375,6 @@
 
 ## 2017-09-04
 - Implement proper backoff with jitter for the retry logic
+
+## 2017-09-04
+- Implement basic rate limiting to avoid overwhelming the downstream service
