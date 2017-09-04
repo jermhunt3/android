@@ -274,3 +274,5 @@
 # Update the deployment docs with the new environment variables
 
 # Fix the test that was flaky due to reliance on system time
+
+# Correct the default so it matches what the documentation says
