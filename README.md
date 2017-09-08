@@ -311,3 +311,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a simple health check endpoint for the load balancer
 
 - Support both relative and absolute paths for the config file
+
+- Update the deployment docs with the new environment variables
