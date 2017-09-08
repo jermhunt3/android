@@ -242,3 +242,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Support environment-specific overrides via separate config files
+
+# Update the API docs with the new query parameters and examples
