@@ -378,3 +378,6 @@
 
 ## 2017-09-04
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2017-09-10
+- Handle the case when the external service returns an empty list
