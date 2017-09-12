@@ -238,3 +238,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Support optional config file path via env var for easier deployment
+
+# Simplify the CLI by merging the two similar subcommands into one
