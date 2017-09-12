@@ -234,3 +234,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Clean up unused imports and fix formatting to match the project style guide
