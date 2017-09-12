@@ -240,3 +240,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Handle missing optional field in the response without raising
