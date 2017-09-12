@@ -232,3 +232,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Fix the off-by-one error in the date range iterator
+
+# Update dependencies and resolve compatibility warning from pytest
