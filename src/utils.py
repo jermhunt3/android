@@ -264,3 +264,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Simplify the config merge logic so overrides are predictable
