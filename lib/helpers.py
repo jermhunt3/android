@@ -242,3 +242,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Handle missing optional field in the response without raising
+
+# Remove obsolete workaround now that the upstream bug is fixed

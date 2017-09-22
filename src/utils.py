@@ -266,3 +266,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Simplify the config merge logic so overrides are predictable
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
