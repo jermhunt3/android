@@ -278,3 +278,5 @@
 # Correct the default so it matches what the documentation says
 
 # Clean up the formatting and run the linter on the changed files
+
+# Update README with installation steps and environment variable documentation

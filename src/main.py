@@ -246,3 +246,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Update the contributing guide with the new review process
+
+# Adjust the batch size to reduce memory usage on large inputs
