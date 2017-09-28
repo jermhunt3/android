@@ -381,3 +381,6 @@
 
 ## 2017-09-10
 - Handle the case when the external service returns an empty list
+
+## 2017-09-28
+- Support optional config file path via env var for easier deployment

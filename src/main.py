@@ -250,3 +250,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Handle connection reset by the peer without crashing the worker
+
+# Add a note in the README about the breaking change in 2.0

@@ -280,3 +280,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Update README with installation steps and environment variable documentation
+
+# Remove redundant check that was already covered by the validator
