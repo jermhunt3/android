@@ -315,3 +315,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the deployment docs with the new environment variables
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Improve error message when the required env var is not set
