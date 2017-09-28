@@ -248,3 +248,5 @@
 # Update the contributing guide with the new review process
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Handle connection reset by the peer without crashing the worker

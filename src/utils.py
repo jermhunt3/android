@@ -268,3 +268,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Simplify the main loop by extracting request handling into a dedicated function
