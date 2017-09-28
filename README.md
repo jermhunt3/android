@@ -313,3 +313,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support both relative and absolute paths for the config file
 
 - Update the deployment docs with the new environment variables
+
+- Fix the ordering of middleware so auth runs before the handler

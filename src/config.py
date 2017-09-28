@@ -282,3 +282,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Remove redundant check that was already covered by the validator
+
+# Bump the CI image to use the latest stable runner version
