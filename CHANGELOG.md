@@ -384,3 +384,6 @@
 
 ## 2017-09-28
 - Support optional config file path via env var for easier deployment
+
+## 2017-10-04
+- Support both YAML and JSON config formats for flexibility
