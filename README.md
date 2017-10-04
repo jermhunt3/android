@@ -317,3 +317,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the ordering of middleware so auth runs before the handler
 
 - Improve error message when the required env var is not set
+
+- Fix issue where empty input was not validated before passing to the parser
