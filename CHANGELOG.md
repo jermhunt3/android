@@ -387,3 +387,6 @@
 
 ## 2017-10-04
 - Support both YAML and JSON config formats for flexibility
+
+## 2017-10-06
+- Remove deprecated CLI flag and update docs to use the new option
