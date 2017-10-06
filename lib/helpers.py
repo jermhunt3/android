@@ -248,3 +248,5 @@
 # Support passing options through the config file as well as CLI
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Adjust the batch size to reduce memory usage on large inputs
