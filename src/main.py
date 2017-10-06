@@ -256,3 +256,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Adjust timeout and retry settings based on production observations
+
+# Adjust buffer size for the stream reader to reduce memory usage

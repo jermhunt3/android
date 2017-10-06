@@ -390,3 +390,6 @@
 
 ## 2017-10-06
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2017-10-06
+- Update README with installation steps and environment variable documentation
