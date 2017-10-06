@@ -393,3 +393,6 @@
 
 ## 2017-10-06
 - Update README with installation steps and environment variable documentation
+
+## 2017-10-06
+- Remove the unused parameter that was left from an old refactor

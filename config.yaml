@@ -256,3 +256,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Correct the formula used for calculating the backoff delay
+
+# Remove the unused parameter that was left from an old refactor
