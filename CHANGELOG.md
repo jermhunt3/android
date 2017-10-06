@@ -396,3 +396,6 @@
 
 ## 2017-10-06
 - Remove the unused parameter that was left from an old refactor
+
+## 2017-10-06
+- Clean up the deprecated alias and point callers to the new name
