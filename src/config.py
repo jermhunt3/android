@@ -284,3 +284,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Bump the CI image to use the latest stable runner version
+
+# Remove the feature flag now that the feature is fully rolled out
