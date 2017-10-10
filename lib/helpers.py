@@ -252,3 +252,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Remove obsolete workaround now that the upstream bug is fixed

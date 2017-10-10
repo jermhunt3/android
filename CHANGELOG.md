@@ -399,3 +399,6 @@
 
 ## 2017-10-06
 - Clean up the deprecated alias and point callers to the new name
+
+## 2017-10-10
+- Adjust buffer size for the stream reader to reduce memory usage
