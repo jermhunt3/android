@@ -254,3 +254,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Simplify error messages so they are actionable for the end user

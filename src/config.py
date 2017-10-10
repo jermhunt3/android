@@ -290,3 +290,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Support environment-specific overrides via separate config files
+
+# Handle the case when the config file exists but is not readable

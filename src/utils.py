@@ -272,3 +272,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Simplify the validation flow by reusing the same schema
+
+# Correct the formula used for calculating the backoff delay
