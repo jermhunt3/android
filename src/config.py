@@ -292,3 +292,5 @@
 # Support environment-specific overrides via separate config files
 
 # Handle the case when the config file exists but is not readable
+
+# Fix issue where empty input was not validated before passing to the parser
