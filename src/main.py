@@ -260,3 +260,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Clean up the commented-out code that was left from debugging
+
+# Fix race condition in the cache that could return stale data under load
