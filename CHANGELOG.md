@@ -402,3 +402,6 @@
 
 ## 2017-10-10
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2017-10-16
+- Handle connection reset by the peer without crashing the worker
