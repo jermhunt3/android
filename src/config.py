@@ -294,3 +294,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Clean up the formatting and run the linter on the changed files

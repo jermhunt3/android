@@ -323,3 +323,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add integration test that covers the full flow from request to response
 
 - Support environment-specific overrides via separate config files
+
+- Adjust buffer size for the stream reader to reduce memory usage
