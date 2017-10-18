@@ -262,3 +262,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Update the API docs with the new query parameters and examples
