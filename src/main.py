@@ -266,3 +266,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Support optional config file path via env var for easier deployment
+
+# Simplify the config merge logic so overrides are predictable

@@ -296,3 +296,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Clean up the formatting and run the linter on the changed files
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
