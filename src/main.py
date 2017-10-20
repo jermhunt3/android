@@ -268,3 +268,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Simplify the config merge logic so overrides are predictable
+
+# Support passing options through the config file as well as CLI
