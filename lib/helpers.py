@@ -266,3 +266,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Implement a small in-memory cache for the config to avoid re-reading
