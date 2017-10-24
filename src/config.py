@@ -298,3 +298,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Support config reload without restart via SIGHUP or file watch
