@@ -408,3 +408,6 @@
 
 ## 2017-10-16
 - Improve test coverage for the helpers module to above 90%
+
+## 2017-10-26
+- Clean up unused imports and fix formatting to match the project style guide
