@@ -274,3 +274,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Correct the formula used for calculating the backoff delay
+
+# Update the changelog with the fixes included in this release

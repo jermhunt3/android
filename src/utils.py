@@ -278,3 +278,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Fix the off-by-one error in the date range iterator
+
+# Correct the default so it matches what the documentation says
