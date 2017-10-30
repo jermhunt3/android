@@ -266,3 +266,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Adjust timeout and retry settings based on production observations
