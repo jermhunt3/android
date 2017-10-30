@@ -300,3 +300,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Improve test coverage for the helpers module to above 90%
