@@ -331,3 +331,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the example config with all available options and comments
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Fix race condition in the cache that could return stale data under load
