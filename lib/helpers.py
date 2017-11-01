@@ -272,3 +272,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Handle the partial write case and retry the remaining bytes
+
+# Support custom headers in the client for API key or auth tokens
