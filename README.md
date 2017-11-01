@@ -335,3 +335,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix race condition in the cache that could return stale data under load
 
 - Bump the tool version and update the pre-commit hook config
+
+- Improve the startup time by lazy-loading the heavy modules

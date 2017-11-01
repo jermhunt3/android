@@ -411,3 +411,6 @@
 
 ## 2017-10-26
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2017-11-01
+- Implement proper cleanup of resources when the process receives SIGTERM
