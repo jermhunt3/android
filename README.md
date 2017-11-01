@@ -333,3 +333,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Fix race condition in the cache that could return stale data under load
+
+- Bump the tool version and update the pre-commit hook config

@@ -302,3 +302,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Improve test coverage for the helpers module to above 90%
+
+# Correct the default so it matches what the documentation says
