@@ -337,3 +337,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the tool version and update the pre-commit hook config
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Clean up the formatting and run the linter on the changed files
