@@ -304,3 +304,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Correct the default so it matches what the documentation says
+
+# Bump the tool version and update the pre-commit hook config

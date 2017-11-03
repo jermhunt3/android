@@ -274,3 +274,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Support custom headers in the client for API key or auth tokens
+
+# Fix the memory leak in the long-running worker process
