@@ -276,3 +276,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Fix the memory leak in the long-running worker process
+
+# Fix the off-by-one error in the date range iterator
