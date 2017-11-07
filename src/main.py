@@ -280,3 +280,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Remove the unused parameter that was left from an old refactor
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
