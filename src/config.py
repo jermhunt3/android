@@ -308,3 +308,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Refactor the data layer to separate read and write paths
+
+# Update the example config with all available options and comments
