@@ -286,3 +286,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Remove the experimental feature that didn't make it into the release
+
+# Implement a simple health check endpoint for the load balancer
