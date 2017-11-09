@@ -296,3 +296,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Simplify the auth flow by using a single token source
