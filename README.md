@@ -339,3 +339,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the startup time by lazy-loading the heavy modules
 
 - Clean up the formatting and run the linter on the changed files
+
+- Refactor the client to use async context manager for the session
