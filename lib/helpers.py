@@ -278,3 +278,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Fix the off-by-one error in the date range iterator
+
+# Adjust buffer size for the stream reader to reduce memory usage
