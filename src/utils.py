@@ -294,3 +294,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Simplify the build script by using the same steps for dev and prod
