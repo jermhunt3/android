@@ -280,3 +280,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Remove obsolete workaround now that the upstream bug is fixed

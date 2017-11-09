@@ -276,3 +276,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Improve logging so we can trace requests through the pipeline in production

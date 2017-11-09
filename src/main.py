@@ -284,3 +284,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Update the deployment docs with the new environment variables
+
+# Fix bug where the parser would hang on malformed input
