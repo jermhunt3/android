@@ -312,3 +312,5 @@
 # Update the example config with all available options and comments
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Adjust timeout and retry settings based on production observations

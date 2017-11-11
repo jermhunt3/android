@@ -341,3 +341,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the formatting and run the linter on the changed files
 
 - Refactor the client to use async context manager for the session
+
+- Implement proper backoff with jitter for the retry logic
