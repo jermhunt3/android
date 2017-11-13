@@ -286,3 +286,5 @@
 # Update the deployment docs with the new environment variables
 
 # Fix bug where the parser would hang on malformed input
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
