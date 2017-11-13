@@ -414,3 +414,6 @@
 
 ## 2017-11-01
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2017-11-13
+- Improve the startup time by lazy-loading the heavy modules
