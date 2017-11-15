@@ -282,3 +282,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Refactor the data layer to separate read and write paths
