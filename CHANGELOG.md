@@ -417,3 +417,6 @@
 
 ## 2017-11-13
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2017-11-15
+- Add proper error handling for invalid config so the app doesn't crash on startup
