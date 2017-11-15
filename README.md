@@ -345,3 +345,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement proper backoff with jitter for the retry logic
 
 - Simplify the validation flow by reusing the same schema
+
+- Update the contributing guide with the new review process
