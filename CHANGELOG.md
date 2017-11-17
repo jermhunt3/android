@@ -420,3 +420,6 @@
 
 ## 2017-11-15
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2017-11-17
+- Remove the temporary debug endpoint before the release
