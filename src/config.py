@@ -316,3 +316,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Correct the default path used when no config file is specified
+
+# Simplify the main loop by extracting request handling into a dedicated function

@@ -423,3 +423,6 @@
 
 ## 2017-11-17
 - Remove the temporary debug endpoint before the release
+
+## 2017-11-17
+- Implement proper cleanup of resources when the process receives SIGTERM

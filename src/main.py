@@ -288,3 +288,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Clean up the deprecated alias and point callers to the new name
