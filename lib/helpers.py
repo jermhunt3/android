@@ -284,3 +284,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Refactor the data layer to separate read and write paths
+
+# Implement request ID propagation for better tracing across services
