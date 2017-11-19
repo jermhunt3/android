@@ -347,3 +347,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the validation flow by reusing the same schema
 
 - Update the contributing guide with the new review process
+
+- Improve performance by caching the result of the expensive lookup

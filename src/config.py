@@ -318,3 +318,5 @@
 # Correct the default path used when no config file is specified
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Clean up the test fixtures and move shared data to a single file
