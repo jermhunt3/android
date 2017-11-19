@@ -290,3 +290,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Improve the setup script to check for required tools before running

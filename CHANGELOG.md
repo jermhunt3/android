@@ -426,3 +426,6 @@
 
 ## 2017-11-17
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2017-11-19
+- Refactor the main entry point to make it easier to test
