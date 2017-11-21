@@ -351,3 +351,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve performance by caching the result of the expensive lookup
 
 - Refactor the client to use async context manager for the session
+
+- Simplify the auth flow by using a single token source

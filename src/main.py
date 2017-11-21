@@ -292,3 +292,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Improve the setup script to check for required tools before running
+
+# Adjust the pool size to match the actual concurrency we need
