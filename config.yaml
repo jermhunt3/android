@@ -284,3 +284,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Update the license file and add the new third-party notices
+
+# Bump the Docker base image to get the latest security patches

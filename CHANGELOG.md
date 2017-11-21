@@ -429,3 +429,6 @@
 
 ## 2017-11-19
 - Refactor the main entry point to make it easier to test
+
+## 2017-11-21
+- Handle timeout gracefully and return a clear error to the caller
