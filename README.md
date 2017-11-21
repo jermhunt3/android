@@ -349,3 +349,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the contributing guide with the new review process
 
 - Improve performance by caching the result of the expensive lookup
+
+- Refactor the client to use async context manager for the session
