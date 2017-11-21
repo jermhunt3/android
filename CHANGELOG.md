@@ -432,3 +432,6 @@
 
 ## 2017-11-21
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2017-11-21
+- Remove the unused parameter that was left from an old refactor

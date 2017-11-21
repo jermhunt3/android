@@ -286,3 +286,5 @@
 # Update the license file and add the new third-party notices
 
 # Bump the Docker base image to get the latest security patches
+
+# Correct the logic that determined whether to use cache or not
