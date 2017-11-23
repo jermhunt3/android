@@ -353,3 +353,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the client to use async context manager for the session
 
 - Simplify the auth flow by using a single token source
+
+- Update the API docs with the new query parameters and examples
