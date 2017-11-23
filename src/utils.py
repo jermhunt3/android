@@ -302,3 +302,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Improve the setup script to check for required tools before running
+
+# Fix bug where the parser would hang on malformed input

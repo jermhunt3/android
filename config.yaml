@@ -288,3 +288,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Correct the logic that determined whether to use cache or not
+
+# Support custom headers in the client for API key or auth tokens
