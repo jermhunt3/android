@@ -292,3 +292,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Update the changelog with the fixes included in this release
