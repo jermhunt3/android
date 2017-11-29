@@ -357,3 +357,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the API docs with the new query parameters and examples
 
 - Simplify error messages so they are actionable for the end user
+
+- Adjust log level for noisy messages that were filling the logs

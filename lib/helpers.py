@@ -290,3 +290,5 @@
 # Correct the default value for the feature flag in production
 
 # Fix the off-by-one error in the date range iterator
+
+# Handle the duplicate key case by merging the values instead of failing

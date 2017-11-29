@@ -438,3 +438,6 @@
 
 ## 2017-11-23
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+## 2017-11-29
+- Add integration tests for the new export endpoint
