@@ -294,3 +294,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Update the changelog with the fixes included in this release
+
+# Support config reload without restart via SIGHUP or file watch

@@ -359,3 +359,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify error messages so they are actionable for the end user
 
 - Adjust log level for noisy messages that were filling the logs
+
+- Remove the feature flag now that the feature is fully rolled out

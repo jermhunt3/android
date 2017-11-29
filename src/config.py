@@ -320,3 +320,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Refactor error handling to use a custom exception hierarchy
