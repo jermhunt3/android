@@ -361,3 +361,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust log level for noisy messages that were filling the logs
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Clean up unused imports and fix formatting to match the project style guide
