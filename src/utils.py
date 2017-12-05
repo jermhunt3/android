@@ -306,3 +306,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Update documentation to reflect the new API and usage examples
+
+# Simplify the validation flow by reusing the same schema

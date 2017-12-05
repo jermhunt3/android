@@ -324,3 +324,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Support loading config from multiple files with later overriding earlier
+
+# Fix issue where empty input was not validated before passing to the parser
