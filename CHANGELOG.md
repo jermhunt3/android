@@ -447,3 +447,6 @@
 
 ## 2017-12-05
 - Remove the temporary debug endpoint before the release
+
+## 2017-12-05
+- Support custom headers in the client for API key or auth tokens
