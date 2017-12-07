@@ -310,3 +310,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Add a small delay between retries to avoid thundering herd
+
+# Clean up the formatting and run the linter on the changed files
