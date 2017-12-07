@@ -298,3 +298,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Refactor the client to use async context manager for the session
+
+# Handle connection reset by the peer without crashing the worker

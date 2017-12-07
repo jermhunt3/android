@@ -294,3 +294,5 @@
 # Improve the setup script to check for required tools before running
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Adjust default timeout value to prevent premature connection drops
