@@ -367,3 +367,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve logging so we can trace requests through the pipeline in production
 
 - Fix the test that was flaky due to reliance on system time
+
+- Improve the startup time by lazy-loading the heavy modules

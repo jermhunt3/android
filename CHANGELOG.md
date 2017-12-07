@@ -453,3 +453,6 @@
 
 ## 2017-12-07
 - Refactor config loading into a separate module for better testability
+
+## 2017-12-07
+- Refactor config loading into a separate module for better testability
