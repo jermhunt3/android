@@ -294,3 +294,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Handle the case when the external service returns an empty list
+
+# Remove deprecated CLI flag and update docs to use the new option

@@ -363,3 +363,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the feature flag now that the feature is fully rolled out
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Improve logging so we can trace requests through the pipeline in production
