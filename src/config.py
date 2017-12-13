@@ -326,3 +326,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Clean up the deprecated alias and point callers to the new name

@@ -298,3 +298,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Remove the experimental feature that didn't make it into the release
+
+# Remove the temporary debug endpoint before the release

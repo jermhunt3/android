@@ -312,3 +312,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Clean up the formatting and run the linter on the changed files
+
+# Fix the encoding issue when reading config files with non-ASCII
