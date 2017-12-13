@@ -302,3 +302,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Refactor config loading into a separate module for better testability
+
+# Add integration test that covers the full flow from request to response
