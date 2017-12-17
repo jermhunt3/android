@@ -296,3 +296,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Support both relative and absolute paths for the config file
