@@ -459,3 +459,6 @@
 
 ## 2017-12-13
 - Handle the case when the config file exists but is not readable
+
+## 2017-12-17
+- Remove the unused parameter that was left from an old refactor
