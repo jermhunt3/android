@@ -371,3 +371,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the startup time by lazy-loading the heavy modules
 
 - Support passing options through the config file as well as CLI
+
+- Fix bug where the parser would hang on malformed input

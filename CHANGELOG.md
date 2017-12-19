@@ -462,3 +462,6 @@
 
 ## 2017-12-17
 - Remove the unused parameter that was left from an old refactor
+
+## 2017-12-19
+- Bump minimum Python version to 3.10 and update type hints accordingly
