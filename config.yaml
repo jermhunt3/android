@@ -306,3 +306,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Improve the setup script to check for required tools before running
