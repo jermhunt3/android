@@ -302,3 +302,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Update documentation to reflect the new API and usage examples
+
+# Refactor the helper to accept an optional callback for progress
