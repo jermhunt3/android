@@ -465,3 +465,6 @@
 
 ## 2017-12-19
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2017-12-21
+- Clean up unused imports and fix formatting to match the project style guide

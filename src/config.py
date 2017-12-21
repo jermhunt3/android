@@ -334,3 +334,5 @@
 # Update the license file and add the new third-party notices
 
 # Update the example config with all available options and comments
+
+# Correct the default value for the feature flag in production
