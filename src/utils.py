@@ -314,3 +314,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Improve logging so we can trace requests through the pipeline in production
