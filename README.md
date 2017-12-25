@@ -373,3 +373,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support passing options through the config file as well as CLI
 
 - Fix bug where the parser would hang on malformed input
+
+- Handle timeout gracefully and return a clear error to the caller
