@@ -377,3 +377,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle timeout gracefully and return a clear error to the caller
 
 - Adjust timeout and retry settings based on production observations
+
+- Implement proper backoff with jitter for the retry logic
