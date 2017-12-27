@@ -375,3 +375,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix bug where the parser would hang on malformed input
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Adjust timeout and retry settings based on production observations
