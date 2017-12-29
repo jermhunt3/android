@@ -342,3 +342,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Update the example config with all available options and comments
+
+# Adjust the batch size to reduce memory usage on large inputs
