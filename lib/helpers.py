@@ -312,3 +312,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Refactor the helper to accept an optional callback for progress
+
+# Refactor error handling to use a custom exception hierarchy
