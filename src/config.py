@@ -340,3 +340,5 @@
 # Bump the version and tag the release in the repo
 
 # Handle connection reset by the peer without crashing the worker
+
+# Update the example config with all available options and comments

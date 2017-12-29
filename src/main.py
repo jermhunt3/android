@@ -310,3 +310,5 @@
 # Add integration tests for the new export endpoint
 
 # Implement a simple health check endpoint for the load balancer
+
+# Update README with installation steps and environment variable documentation
