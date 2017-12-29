@@ -338,3 +338,5 @@
 # Correct the default value for the feature flag in production
 
 # Bump the version and tag the release in the repo
+
+# Handle connection reset by the peer without crashing the worker

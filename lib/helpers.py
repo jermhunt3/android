@@ -308,3 +308,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Adjust timeout and retry settings based on production observations
+
+# Remove the unused parameter that was left from an old refactor
