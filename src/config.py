@@ -344,3 +344,5 @@
 # Update the example config with all available options and comments
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Support passing options through the config file as well as CLI

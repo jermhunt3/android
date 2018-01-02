@@ -320,3 +320,5 @@
 # Correct the default so it matches what the documentation says
 
 # Adjust timeout and retry settings based on production observations
+
+# Handle the duplicate key case by merging the values instead of failing
