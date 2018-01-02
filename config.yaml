@@ -318,3 +318,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Correct the default so it matches what the documentation says
+
+# Adjust timeout and retry settings based on production observations
