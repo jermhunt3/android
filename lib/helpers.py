@@ -314,3 +314,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Correct the default so it matches what the documentation says

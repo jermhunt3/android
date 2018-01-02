@@ -346,3 +346,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Support passing options through the config file as well as CLI
+
+# Adjust the threshold so we only log when it's actually an issue
