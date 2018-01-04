@@ -318,3 +318,5 @@
 # Correct the default so it matches what the documentation says
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Remove redundant check that was already covered by the validator

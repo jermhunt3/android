@@ -381,3 +381,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement proper backoff with jitter for the retry logic
 
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+- Support both relative and absolute paths for the config file
