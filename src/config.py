@@ -352,3 +352,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Correct the formula used for calculating the backoff delay
+
+# Remove deprecated CLI flag and update docs to use the new option
