@@ -350,3 +350,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Support both YAML and JSON config formats for flexibility
+
+# Correct the formula used for calculating the backoff delay
