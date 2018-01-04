@@ -318,3 +318,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Update documentation to reflect the new API and usage examples

@@ -383,3 +383,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump minimum Python version to 3.10 and update type hints accordingly
 
 - Support both relative and absolute paths for the config file
+
+- Clean up the formatting and run the linter on the changed files
