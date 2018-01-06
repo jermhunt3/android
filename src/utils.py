@@ -322,3 +322,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Support both YAML and JSON config formats for flexibility
+
+# Remove the temporary debug endpoint before the release
