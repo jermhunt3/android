@@ -385,3 +385,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support both relative and absolute paths for the config file
 
 - Clean up the formatting and run the linter on the changed files
+
+- Improve performance by caching the result of the expensive lookup
