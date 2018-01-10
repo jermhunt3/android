@@ -387,3 +387,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the formatting and run the linter on the changed files
 
 - Improve performance by caching the result of the expensive lookup
+
+- Improve logging so we can trace requests through the pipeline in production

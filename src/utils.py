@@ -324,3 +324,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Remove the temporary debug endpoint before the release
+
+# Update the example config with all available options and comments
