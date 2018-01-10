@@ -320,3 +320,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Remove redundant check that was already covered by the validator
+
+# Add integration tests for the new export endpoint

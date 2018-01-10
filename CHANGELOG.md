@@ -468,3 +468,6 @@
 
 ## 2017-12-21
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2018-01-10
+- Implement a small in-memory cache for the config to avoid re-reading
