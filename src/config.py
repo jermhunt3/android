@@ -354,3 +354,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Fix the ordering of middleware so auth runs before the handler

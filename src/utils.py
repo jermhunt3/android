@@ -326,3 +326,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Update the example config with all available options and comments
+
+# Remove the feature flag now that the feature is fully rolled out
