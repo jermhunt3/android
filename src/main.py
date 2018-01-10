@@ -318,3 +318,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Correct the formula used for calculating the backoff delay
+
+# Correct the docstring to match the actual behavior of the function
