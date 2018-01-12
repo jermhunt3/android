@@ -358,3 +358,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Implement request ID propagation for better tracing across services
