@@ -391,3 +391,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve logging so we can trace requests through the pipeline in production
 
 - Correct the formula used for calculating the backoff delay
+
+- Support both YAML and JSON config formats for flexibility
