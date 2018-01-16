@@ -360,3 +360,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Implement request ID propagation for better tracing across services
+
+# Support optional config file path via env var for easier deployment

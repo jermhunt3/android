@@ -393,3 +393,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the formula used for calculating the backoff delay
 
 - Support both YAML and JSON config formats for flexibility
+
+- Bump the tool version and update the pre-commit hook config
