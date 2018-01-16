@@ -397,3 +397,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the tool version and update the pre-commit hook config
 
 - Clean up duplicate logic between the sync and async code paths
+
+- Simplify error messages so they are actionable for the end user
