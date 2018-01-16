@@ -471,3 +471,6 @@
 
 ## 2018-01-10
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2018-01-16
+- Support custom headers in the client for API key or auth tokens

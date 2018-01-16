@@ -326,3 +326,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Improve the error recovery when the database connection is lost
+
+# Update the contributing guide with the new review process

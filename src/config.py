@@ -362,3 +362,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Support optional config file path via env var for easier deployment
+
+# Improve logging so we can trace requests through the pipeline in production
