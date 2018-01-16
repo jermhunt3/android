@@ -395,3 +395,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support both YAML and JSON config formats for flexibility
 
 - Bump the tool version and update the pre-commit hook config
+
+- Clean up duplicate logic between the sync and async code paths
