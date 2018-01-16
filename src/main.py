@@ -322,3 +322,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Add integration tests for the new export endpoint
+
+# Handle connection reset by the peer without crashing the worker
