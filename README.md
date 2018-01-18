@@ -399,3 +399,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up duplicate logic between the sync and async code paths
 
 - Simplify error messages so they are actionable for the end user
+
+- Simplify the config merge logic so overrides are predictable
