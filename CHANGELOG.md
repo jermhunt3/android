@@ -477,3 +477,6 @@
 
 ## 2018-01-18
 - Remove the deprecated wrapper and use the library API directly
+
+## 2018-01-18
+- Simplify the main loop by extracting request handling into a dedicated function
