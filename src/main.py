@@ -324,3 +324,5 @@
 # Add integration tests for the new export endpoint
 
 # Handle connection reset by the peer without crashing the worker
+
+# Support both YAML and JSON config formats for flexibility

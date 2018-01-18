@@ -474,3 +474,6 @@
 
 ## 2018-01-16
 - Support custom headers in the client for API key or auth tokens
+
+## 2018-01-18
+- Remove the deprecated wrapper and use the library API directly

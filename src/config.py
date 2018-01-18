@@ -364,3 +364,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Simplify the main loop by extracting request handling into a dedicated function
