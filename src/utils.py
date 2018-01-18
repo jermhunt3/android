@@ -332,3 +332,5 @@
 # Support both relative and absolute paths for the config file
 
 # Correct the default value for the feature flag in production
+
+# Update the changelog with the fixes included in this release
