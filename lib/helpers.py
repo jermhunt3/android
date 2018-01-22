@@ -326,3 +326,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Correct the formula used for calculating the backoff delay
+
+# Simplify the dependency injection so it's easier to mock in tests

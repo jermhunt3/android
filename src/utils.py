@@ -336,3 +336,5 @@
 # Update the changelog with the fixes included in this release
 
 # Refactor the data layer to separate read and write paths
+
+# Bump the library version and pin the dependency in requirements
