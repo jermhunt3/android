@@ -334,3 +334,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Simplify the CLI by merging the two similar subcommands into one
