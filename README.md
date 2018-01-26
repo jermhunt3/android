@@ -401,3 +401,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify error messages so they are actionable for the end user
 
 - Simplify the config merge logic so overrides are predictable
+
+- Handle the duplicate key case by merging the values instead of failing
