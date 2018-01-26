@@ -338,3 +338,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Bump the library version and pin the dependency in requirements
+
+# Fix bug where the parser would hang on malformed input
