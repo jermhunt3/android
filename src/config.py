@@ -370,3 +370,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Simplify the dependency injection so it's easier to mock in tests
