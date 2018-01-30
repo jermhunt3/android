@@ -330,3 +330,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Remove the temporary debug endpoint before the release
+
+# Add a unit test for the edge case when the list is empty

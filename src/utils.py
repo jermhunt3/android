@@ -342,3 +342,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Improve the setup script to check for required tools before running
+
+# Remove the temporary debug endpoint before the release

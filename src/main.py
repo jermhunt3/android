@@ -332,3 +332,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Fix the test that was flaky due to reliance on system time
+
+# Refactor the client to use async context manager for the session
