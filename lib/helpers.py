@@ -332,3 +332,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Add a unit test for the edge case when the list is empty
+
+# Correct the docstring to match the actual behavior of the function

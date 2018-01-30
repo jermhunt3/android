@@ -480,3 +480,6 @@
 
 ## 2018-01-18
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2018-01-30
+- Handle connection reset by the peer without crashing the worker
