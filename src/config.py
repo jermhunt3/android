@@ -372,3 +372,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Improve logging so we can trace requests through the pipeline in production
