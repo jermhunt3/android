@@ -403,3 +403,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the config merge logic so overrides are predictable
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Adjust the threshold so we only log when it's actually an issue
