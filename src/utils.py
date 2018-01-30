@@ -344,3 +344,5 @@
 # Improve the setup script to check for required tools before running
 
 # Remove the temporary debug endpoint before the release
+
+# Adjust the batch size to reduce memory usage on large inputs

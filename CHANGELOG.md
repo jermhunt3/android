@@ -483,3 +483,6 @@
 
 ## 2018-01-30
 - Handle connection reset by the peer without crashing the worker
+
+## 2018-01-30
+- Adjust the queue size to prevent drops under burst traffic
