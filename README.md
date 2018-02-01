@@ -407,3 +407,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the threshold so we only log when it's actually an issue
 
 - Correct the comparison that was using the wrong operator
+
+- Refactor error handling to use a custom exception hierarchy
