@@ -342,3 +342,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Handle missing optional field in the response without raising
+
+# Bump the Docker base image to get the latest security patches

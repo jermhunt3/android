@@ -409,3 +409,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the comparison that was using the wrong operator
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Correct the docstring to match the actual behavior of the function
