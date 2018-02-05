@@ -486,3 +486,6 @@
 
 ## 2018-01-30
 - Adjust the queue size to prevent drops under burst traffic
+
+## 2018-02-05
+- Handle missing optional field in the response without raising
