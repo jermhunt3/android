@@ -348,3 +348,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Add integration tests for the new export endpoint
+
+# Remove the unused parameter that was left from an old refactor

@@ -344,3 +344,5 @@
 # Handle missing optional field in the response without raising
 
 # Bump the Docker base image to get the latest security patches
+
+# Implement fallback to default value when config key is missing
