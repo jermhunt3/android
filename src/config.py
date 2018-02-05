@@ -376,3 +376,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Add a unit test for the edge case when the list is empty
+
+# Clean up leftover code from the previous implementation
