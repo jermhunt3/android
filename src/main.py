@@ -334,3 +334,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Refactor the client to use async context manager for the session
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

@@ -336,3 +336,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Support config reload without restart via SIGHUP or file watch
