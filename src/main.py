@@ -336,3 +336,5 @@
 # Refactor the client to use async context manager for the session
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Improve the setup script to check for required tools before running

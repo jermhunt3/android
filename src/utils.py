@@ -352,3 +352,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Add a small delay between retries to avoid thundering herd
+
+# Simplify the CLI by merging the two similar subcommands into one

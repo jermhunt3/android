@@ -413,3 +413,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the docstring to match the actual behavior of the function
 
 - Implement a simple health check endpoint for the load balancer
+
+- Refactor the parser to use a proper state machine instead of regex
