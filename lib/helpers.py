@@ -338,3 +338,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Update the API docs with the new query parameters and examples
