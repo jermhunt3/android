@@ -415,3 +415,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a simple health check endpoint for the load balancer
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Refactor the helper to accept an optional callback for progress
