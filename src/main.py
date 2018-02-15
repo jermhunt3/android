@@ -338,3 +338,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Improve the setup script to check for required tools before running
+
+# Adjust the queue size to prevent drops under burst traffic

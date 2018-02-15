@@ -495,3 +495,6 @@
 
 ## 2018-02-15
 - Implement a simple health check endpoint for the load balancer
+
+## 2018-02-15
+- Adjust buffer size for the stream reader to reduce memory usage
