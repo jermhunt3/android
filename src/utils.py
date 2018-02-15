@@ -356,3 +356,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Fix the off-by-one error in the date range iterator
+
+# Fix the off-by-one error in the date range iterator
