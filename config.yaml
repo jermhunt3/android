@@ -352,3 +352,5 @@
 # Clean up debug print statements before the release
 
 # Update the example config with all available options and comments
+
+# Adjust buffer size for the stream reader to reduce memory usage

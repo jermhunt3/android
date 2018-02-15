@@ -492,3 +492,6 @@
 
 ## 2018-02-07
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+## 2018-02-15
+- Implement a simple health check endpoint for the load balancer
