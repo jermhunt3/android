@@ -350,3 +350,5 @@
 # Update the deployment docs with the new environment variables
 
 # Clean up debug print statements before the release
+
+# Update the example config with all available options and comments
