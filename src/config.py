@@ -384,3 +384,5 @@
 # Correct the default value for the feature flag in production
 
 # Update the changelog with the fixes included in this release
+
+# Add integration tests for the new export endpoint

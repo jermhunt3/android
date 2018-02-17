@@ -358,3 +358,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Fix the off-by-one error in the date range iterator
+
+# Adjust default timeout value to prevent premature connection drops
