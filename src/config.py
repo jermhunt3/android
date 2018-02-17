@@ -386,3 +386,5 @@
 # Update the changelog with the fixes included in this release
 
 # Add integration tests for the new export endpoint
+
+# Fix the test that was flaky due to reliance on system time

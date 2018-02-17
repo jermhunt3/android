@@ -340,3 +340,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Update the API docs with the new query parameters and examples
+
+# Support passing secrets via a separate file for security
