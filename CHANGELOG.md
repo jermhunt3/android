@@ -498,3 +498,6 @@
 
 ## 2018-02-15
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2018-02-17
+- Refactor utils to use a single source of truth for default values
