@@ -501,3 +501,6 @@
 
 ## 2018-02-17
 - Refactor utils to use a single source of truth for default values
+
+## 2018-02-19
+- Improve the startup time by lazy-loading the heavy modules

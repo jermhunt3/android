@@ -419,3 +419,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the helper to accept an optional callback for progress
 
 - Refactor the helper to accept an optional callback for progress
+
+- Bump version to 1.2.0 and add changelog entry for the new features
