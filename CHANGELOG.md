@@ -510,3 +510,6 @@
 
 ## 2018-02-21
 - Clean up debug print statements before the release
+
+## 2018-02-21
+- Update the deployment docs with the new environment variables
