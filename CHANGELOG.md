@@ -507,3 +507,6 @@
 
 ## 2018-02-21
 - Correct the timestamp format to use ISO 8601 for consistency
+
+## 2018-02-21
+- Clean up debug print statements before the release
