@@ -340,3 +340,5 @@
 # Improve the setup script to check for required tools before running
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Bump the tool version and update the pre-commit hook config

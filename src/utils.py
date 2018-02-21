@@ -360,3 +360,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Correct the formula used for calculating the backoff delay

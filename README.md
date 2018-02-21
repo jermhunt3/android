@@ -423,3 +423,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump version to 1.2.0 and add changelog entry for the new features
 
 - Correct the logic that determined whether to use cache or not
+
+- Update the contributing guide with the new review process
