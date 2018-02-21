@@ -504,3 +504,6 @@
 
 ## 2018-02-19
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2018-02-21
+- Correct the timestamp format to use ISO 8601 for consistency
