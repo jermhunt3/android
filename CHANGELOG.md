@@ -513,3 +513,6 @@
 
 ## 2018-02-21
 - Update the deployment docs with the new environment variables
+
+## 2018-02-25
+- Support config reload without restart via SIGHUP or file watch
