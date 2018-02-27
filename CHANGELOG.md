@@ -516,3 +516,6 @@
 
 ## 2018-02-25
 - Support config reload without restart via SIGHUP or file watch
+
+## 2018-02-27
+- Adjust the default concurrency limit based on load test results

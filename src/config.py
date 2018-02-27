@@ -390,3 +390,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Implement request ID propagation for better tracing across services
+
+# Handle the case when the config file exists but is not readable

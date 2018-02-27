@@ -425,3 +425,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the logic that determined whether to use cache or not
 
 - Update the contributing guide with the new review process
+
+- Clean up the formatting and run the linter on the changed files
