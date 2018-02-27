@@ -392,3 +392,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Handle the case when the config file exists but is not readable
+
+# Improve error message when the required env var is not set
