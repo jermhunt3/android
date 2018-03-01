@@ -362,3 +362,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Correct the formula used for calculating the backoff delay
+
+# Refactor the parser to use a proper state machine instead of regex
