@@ -59,3 +59,5 @@ If you find this project useful, consider giving it a star on GitHub!
 It helps others discover the project and motivates us to keep improving.
 
 [![Home Assistant - A project from the Open Home Foundation](https://www.openhomefoundation.org/badges/home-assistant.png)](https://www.openhomefoundation.org/)
+
+- Implement a simple health check endpoint for the load balancer
