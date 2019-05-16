@@ -3,3 +3,6 @@
 
 ## 2019-05-16
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2019-05-16
+- Clean up the test fixtures and move shared data to a single file
