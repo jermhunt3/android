@@ -65,3 +65,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the tool version and update the pre-commit hook config
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Update README with installation steps and environment variable documentation
