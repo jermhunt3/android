@@ -63,3 +63,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a simple health check endpoint for the load balancer
 
 - Bump the tool version and update the pre-commit hook config
+
+- Handle the duplicate key case by merging the values instead of failing

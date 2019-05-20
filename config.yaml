@@ -6,3 +6,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Fix incorrect type hint that was causing mypy to fail in CI
