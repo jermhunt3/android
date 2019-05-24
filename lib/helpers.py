@@ -6,3 +6,5 @@
 # Correct the default value for the feature flag in production
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Correct the default so it matches what the documentation says
