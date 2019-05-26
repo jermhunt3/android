@@ -67,3 +67,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the duplicate key case by merging the values instead of failing
 
 - Update README with installation steps and environment variable documentation
+
+- Update dependencies and resolve compatibility warning from pytest
