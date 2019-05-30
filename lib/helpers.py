@@ -10,3 +10,5 @@
 # Correct the default so it matches what the documentation says
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Improve logging so we can trace requests through the pipeline in production

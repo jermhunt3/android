@@ -8,3 +8,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Improve the error recovery when the database connection is lost
