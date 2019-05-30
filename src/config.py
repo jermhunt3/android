@@ -6,3 +6,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Fix incorrect type hint that was causing mypy to fail in CI

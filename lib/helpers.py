@@ -8,3 +8,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Correct the default so it matches what the documentation says
+
+# Handle the duplicate key case by merging the values instead of failing
