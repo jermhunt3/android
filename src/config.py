@@ -10,3 +10,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Improve the error recovery when the database connection is lost
+
+# Adjust the pool size to match the actual concurrency we need
