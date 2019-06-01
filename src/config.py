@@ -14,3 +14,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Simplify the main loop by extracting request handling into a dedicated function
