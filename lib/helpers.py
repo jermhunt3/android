@@ -14,3 +14,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix the off-by-one error in the date range iterator
