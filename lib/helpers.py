@@ -16,3 +16,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Fix the off-by-one error in the date range iterator
+
+# Correct the formula used for calculating the backoff delay

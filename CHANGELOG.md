@@ -9,3 +9,6 @@
 
 ## 2019-06-03
 - Bump the library version and pin the dependency in requirements
+
+## 2019-06-07
+- Handle the redirect response and follow it to get the final resource
