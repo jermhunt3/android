@@ -18,3 +18,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Update the API docs with the new query parameters and examples
+
+# Fix incorrect type hint that was causing mypy to fail in CI
