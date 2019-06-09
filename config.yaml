@@ -10,3 +10,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Add a unit test for the edge case when the list is empty
+
+# Clean up unused imports and fix formatting to match the project style guide
