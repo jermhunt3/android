@@ -14,3 +14,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Support custom headers in the client for API key or auth tokens

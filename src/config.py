@@ -20,3 +20,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
