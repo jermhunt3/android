@@ -69,3 +69,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update README with installation steps and environment variable documentation
 
 - Update dependencies and resolve compatibility warning from pytest
+
+- Handle the case when the external service returns an empty list
