@@ -12,3 +12,6 @@
 
 ## 2019-06-07
 - Handle the redirect response and follow it to get the final resource
+
+## 2019-06-13
+- Bump the dependency to fix the compatibility issue with Python 3.12
