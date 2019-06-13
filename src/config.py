@@ -22,3 +22,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Handle edge case when the response body is empty but status is 200
