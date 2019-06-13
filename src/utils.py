@@ -18,3 +18,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Fix race condition in the cache that could return stale data under load
+
+# Bump the Docker base image to get the latest security patches
