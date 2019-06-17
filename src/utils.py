@@ -20,3 +20,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Bump the Docker base image to get the latest security patches
+
+# Simplify the auth flow by using a single token source
