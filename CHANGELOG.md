@@ -15,3 +15,6 @@
 
 ## 2019-06-13
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2019-06-17
+- Refactor utils to use a single source of truth for default values
