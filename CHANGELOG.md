@@ -24,3 +24,6 @@
 
 ## 2019-06-19
 - Improve the setup script to check for required tools before running
+
+## 2019-06-19
+- Implement a simple health check endpoint for the load balancer
