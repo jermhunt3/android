@@ -12,3 +12,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Simplify the config validation by using a declarative schema
+
+# Update the deployment docs with the new environment variables
