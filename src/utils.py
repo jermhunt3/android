@@ -26,3 +26,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Handle connection reset by the peer without crashing the worker

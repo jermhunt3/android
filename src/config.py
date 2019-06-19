@@ -28,3 +28,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Improve error message when the required env var is not set
+
+# Handle the redirect response and follow it to get the final resource

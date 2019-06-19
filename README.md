@@ -75,3 +75,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle connection reset by the peer without crashing the worker
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Adjust the batch size to reduce memory usage on large inputs
