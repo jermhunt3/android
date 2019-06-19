@@ -73,3 +73,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the case when the external service returns an empty list
 
 - Handle connection reset by the peer without crashing the worker
+
+- Correct the timestamp format to use ISO 8601 for consistency

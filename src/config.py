@@ -26,3 +26,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Improve error message when the required env var is not set
