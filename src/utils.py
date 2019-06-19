@@ -22,3 +22,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Simplify the auth flow by using a single token source
+
+# Remove obsolete workaround now that the upstream bug is fixed
