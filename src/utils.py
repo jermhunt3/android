@@ -24,3 +24,5 @@
 # Simplify the auth flow by using a single token source
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Adjust the queue size to prevent drops under burst traffic

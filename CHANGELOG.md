@@ -21,3 +21,6 @@
 
 ## 2019-06-19
 - Support environment-specific overrides via separate config files
+
+## 2019-06-19
+- Improve the setup script to check for required tools before running
