@@ -27,3 +27,6 @@
 
 ## 2019-06-19
 - Implement a simple health check endpoint for the load balancer
+
+## 2019-06-21
+- Adjust the pool size to match the actual concurrency we need

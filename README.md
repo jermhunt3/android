@@ -77,3 +77,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Adjust the batch size to reduce memory usage on large inputs
+
+- Fix incorrect type hint that was causing mypy to fail in CI
