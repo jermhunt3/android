@@ -14,3 +14,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Update the deployment docs with the new environment variables
+
+# Improve the setup script to check for required tools before running

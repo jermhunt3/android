@@ -28,3 +28,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Handle connection reset by the peer without crashing the worker
+
+# Simplify the build script by using the same steps for dev and prod
