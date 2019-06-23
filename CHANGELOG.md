@@ -30,3 +30,6 @@
 
 ## 2019-06-21
 - Adjust the pool size to match the actual concurrency we need
+
+## 2019-06-23
+- Clean up unused imports and fix formatting to match the project style guide
