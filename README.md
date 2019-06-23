@@ -79,3 +79,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Correct the default value for the feature flag in production
