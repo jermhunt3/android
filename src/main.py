@@ -16,3 +16,5 @@
 # Update the deployment docs with the new environment variables
 
 # Improve the setup script to check for required tools before running
+
+# Clean up the formatting and run the linter on the changed files
