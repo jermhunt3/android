@@ -81,3 +81,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Correct the default value for the feature flag in production
+
+- Correct the default path used when no config file is specified

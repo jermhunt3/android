@@ -24,3 +24,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Handle the redirect response and follow it to get the final resource
