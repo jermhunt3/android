@@ -30,3 +30,5 @@
 # Improve error message when the required env var is not set
 
 # Handle the redirect response and follow it to get the final resource
+
+# Improve the CLI help text so it's clear how to use each option
