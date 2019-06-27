@@ -18,3 +18,5 @@
 # Improve the setup script to check for required tools before running
 
 # Clean up the formatting and run the linter on the changed files
+
+# Remove the deprecated wrapper and use the library API directly
