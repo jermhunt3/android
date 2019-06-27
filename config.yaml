@@ -18,3 +18,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Add a comment explaining why we disable the linter on this line
+
+# Bump version to 1.2.0 and add changelog entry for the new features
