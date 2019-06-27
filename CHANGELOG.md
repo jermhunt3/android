@@ -33,3 +33,6 @@
 
 ## 2019-06-23
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2019-06-27
+- Implement a small in-memory cache for the config to avoid re-reading
