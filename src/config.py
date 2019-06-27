@@ -36,3 +36,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Add validation for the config schema before applying settings
+
+# Correct typo in the error message shown when validation fails

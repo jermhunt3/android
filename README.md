@@ -85,3 +85,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the default path used when no config file is specified
 
 - Add a small delay between retries to avoid thundering herd
+
+- Refactor the main entry point to make it easier to test
