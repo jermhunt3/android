@@ -32,3 +32,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Bump the version and tag the release in the repo

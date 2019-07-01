@@ -87,3 +87,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a small delay between retries to avoid thundering herd
 
 - Refactor the main entry point to make it easier to test
+
+- Remove deprecated CLI flag and update docs to use the new option

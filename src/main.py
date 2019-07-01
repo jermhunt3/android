@@ -24,3 +24,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Support passing options through the config file as well as CLI
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
