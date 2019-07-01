@@ -89,3 +89,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the main entry point to make it easier to test
 
 - Remove deprecated CLI flag and update docs to use the new option
+
+- Correct the logic that determined whether to use cache or not

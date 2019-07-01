@@ -24,3 +24,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Improve test coverage for the helpers module to above 90%
