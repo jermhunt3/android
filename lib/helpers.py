@@ -28,3 +28,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Remove the temporary debug endpoint before the release
+
+# Fix the test that was flaky due to reliance on system time
