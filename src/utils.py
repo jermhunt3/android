@@ -40,3 +40,5 @@
 # Update the deployment docs with the new environment variables
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Implement proper cleanup of resources when the process receives SIGTERM

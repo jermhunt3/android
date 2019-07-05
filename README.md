@@ -93,3 +93,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the logic that determined whether to use cache or not
 
 - Simplify the validation flow by reusing the same schema
+
+- Improve error message when the required env var is not set
