@@ -26,3 +26,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Handle the redirect response and follow it to get the final resource
+
+# Remove the temporary debug endpoint before the release

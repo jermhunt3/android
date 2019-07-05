@@ -38,3 +38,5 @@
 # Handle missing optional field in the response without raising
 
 # Update the deployment docs with the new environment variables
+
+# Implement a small in-memory cache for the config to avoid re-reading
