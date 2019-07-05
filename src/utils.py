@@ -34,3 +34,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Bump the version and tag the release in the repo
+
+# Handle missing optional field in the response without raising
