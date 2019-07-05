@@ -36,3 +36,5 @@
 # Bump the version and tag the release in the repo
 
 # Handle missing optional field in the response without raising
+
+# Update the deployment docs with the new environment variables
