@@ -36,3 +36,6 @@
 
 ## 2019-06-27
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2019-07-07
+- Simplify the validation flow by reusing the same schema

@@ -42,3 +42,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Implement fallback to default value when config key is missing
