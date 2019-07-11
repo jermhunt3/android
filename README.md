@@ -95,3 +95,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the validation flow by reusing the same schema
 
 - Improve error message when the required env var is not set
+
+- Implement request ID propagation for better tracing across services
