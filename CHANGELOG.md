@@ -42,3 +42,6 @@
 
 ## 2019-07-17
 - Support passing secrets via a separate file for security
+
+## 2019-07-17
+- Add validation for the config schema before applying settings
