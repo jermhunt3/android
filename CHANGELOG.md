@@ -39,3 +39,6 @@
 
 ## 2019-07-07
 - Simplify the validation flow by reusing the same schema
+
+## 2019-07-17
+- Support passing secrets via a separate file for security
