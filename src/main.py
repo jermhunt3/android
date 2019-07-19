@@ -30,3 +30,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Handle missing optional field in the response without raising

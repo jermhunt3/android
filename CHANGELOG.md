@@ -48,3 +48,6 @@
 
 ## 2019-07-19
 - Add a note in the README about the breaking change in 2.0
+
+## 2019-07-19
+- Improve the error recovery when the database connection is lost
