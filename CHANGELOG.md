@@ -45,3 +45,6 @@
 
 ## 2019-07-17
 - Add validation for the config schema before applying settings
+
+## 2019-07-19
+- Add a note in the README about the breaking change in 2.0
