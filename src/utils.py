@@ -48,3 +48,5 @@
 # Refactor the client to use async context manager for the session
 
 # Update the deployment docs with the new environment variables
+
+# Bump the library version and pin the dependency in requirements
