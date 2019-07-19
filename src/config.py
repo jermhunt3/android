@@ -38,3 +38,5 @@
 # Add validation for the config schema before applying settings
 
 # Correct typo in the error message shown when validation fails
+
+# Improve test coverage for the helpers module to above 90%

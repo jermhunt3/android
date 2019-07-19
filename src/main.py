@@ -32,3 +32,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Handle missing optional field in the response without raising
+
+# Refactor the data layer to separate read and write paths
