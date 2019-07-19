@@ -46,3 +46,5 @@
 # Implement fallback to default value when config key is missing
 
 # Refactor the client to use async context manager for the session
+
+# Update the deployment docs with the new environment variables
