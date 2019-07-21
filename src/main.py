@@ -34,3 +34,5 @@
 # Handle missing optional field in the response without raising
 
 # Refactor the data layer to separate read and write paths
+
+# Support config reload without restart via SIGHUP or file watch
