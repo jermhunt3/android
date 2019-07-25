@@ -101,3 +101,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Correct the default value for the feature flag in production
+
+- Refactor utils to use a single source of truth for default values

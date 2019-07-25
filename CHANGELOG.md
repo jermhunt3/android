@@ -51,3 +51,6 @@
 
 ## 2019-07-19
 - Improve the error recovery when the database connection is lost
+
+## 2019-07-25
+- Clean up the TODO comments that were already addressed
