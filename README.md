@@ -103,3 +103,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the default value for the feature flag in production
 
 - Refactor utils to use a single source of truth for default values
+
+- Adjust default timeout value to prevent premature connection drops

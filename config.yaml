@@ -30,3 +30,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Handle the partial write case and retry the remaining bytes
+
+# Fix the memory leak in the long-running worker process

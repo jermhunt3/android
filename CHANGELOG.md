@@ -54,3 +54,6 @@
 
 ## 2019-07-25
 - Clean up the TODO comments that were already addressed
+
+## 2019-07-25
+- Implement proper backoff with jitter for the retry logic
