@@ -36,3 +36,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Clean up the formatting and run the linter on the changed files
