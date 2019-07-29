@@ -32,3 +32,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Fix the memory leak in the long-running worker process
+
+# Remove the experimental feature that didn't make it into the release

@@ -57,3 +57,6 @@
 
 ## 2019-07-25
 - Implement proper backoff with jitter for the retry logic
+
+## 2019-07-29
+- Implement fallback to default value when config key is missing

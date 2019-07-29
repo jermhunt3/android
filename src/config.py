@@ -46,3 +46,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Clean up the commented-out code that was left from debugging
+
+# Clean up the deprecated alias and point callers to the new name
