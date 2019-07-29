@@ -36,3 +36,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Update documentation to reflect the new API and usage examples
+
+# Add integration test that covers the full flow from request to response
