@@ -56,3 +56,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Fix issue where empty input was not validated before passing to the parser

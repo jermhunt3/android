@@ -60,3 +60,6 @@
 
 ## 2019-07-29
 - Implement fallback to default value when config key is missing
+
+## 2019-07-29
+- Add integration tests for the new export endpoint
