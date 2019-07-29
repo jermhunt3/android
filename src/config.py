@@ -48,3 +48,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Implement proper backoff with jitter for the retry logic

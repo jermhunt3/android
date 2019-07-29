@@ -54,3 +54,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Clean up the commented-out code that was left from debugging
+
+# Implement a simple metrics endpoint for Prometheus scraping

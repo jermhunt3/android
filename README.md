@@ -105,3 +105,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor utils to use a single source of truth for default values
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Refactor the helper to accept an optional callback for progress
