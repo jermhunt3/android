@@ -50,3 +50,5 @@
 # Update the deployment docs with the new environment variables
 
 # Bump the library version and pin the dependency in requirements
+
+# Simplify the main loop by extracting request handling into a dedicated function
