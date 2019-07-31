@@ -109,3 +109,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the helper to accept an optional callback for progress
 
 - Support passing secrets via a separate file for security
+
+- Implement proper backoff with jitter for the retry logic
