@@ -107,3 +107,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust default timeout value to prevent premature connection drops
 
 - Refactor the helper to accept an optional callback for progress
+
+- Support passing secrets via a separate file for security
