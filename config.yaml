@@ -38,3 +38,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Update the contributing guide with the new review process
+
+# Simplify the main loop by extracting request handling into a dedicated function
