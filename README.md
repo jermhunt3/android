@@ -113,3 +113,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement proper backoff with jitter for the retry logic
 
 - Fix the test that was flaky due to reliance on system time
+
+- Improve error message when the required env var is not set

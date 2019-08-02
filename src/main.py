@@ -44,3 +44,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Refactor the data layer to separate read and write paths
+
+# Update the example config with all available options and comments
