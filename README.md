@@ -111,3 +111,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support passing secrets via a separate file for security
 
 - Implement proper backoff with jitter for the retry logic
+
+- Fix the test that was flaky due to reliance on system time
