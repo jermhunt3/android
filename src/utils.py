@@ -58,3 +58,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Remove redundant check that was already covered by the validator
