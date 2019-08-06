@@ -52,3 +52,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Adjust the default concurrency limit based on load test results
+
+# Bump dependency to get the security fix for the reported CVE

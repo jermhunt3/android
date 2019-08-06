@@ -63,3 +63,6 @@
 
 ## 2019-07-29
 - Add integration tests for the new export endpoint
+
+## 2019-08-06
+- Fix the encoding issue when reading config files with non-ASCII
