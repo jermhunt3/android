@@ -117,3 +117,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve error message when the required env var is not set
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Refactor exports so the public API is clearer and easier to use

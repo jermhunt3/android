@@ -62,3 +62,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Update the example config with all available options and comments
+
+# Remove redundant check that was already covered by the validator
