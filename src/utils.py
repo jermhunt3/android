@@ -60,3 +60,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Remove redundant check that was already covered by the validator
+
+# Update the example config with all available options and comments

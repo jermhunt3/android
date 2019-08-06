@@ -115,3 +115,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the test that was flaky due to reliance on system time
 
 - Improve error message when the required env var is not set
+
+- Remove the deprecated wrapper and use the library API directly

@@ -42,3 +42,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Bump the CI image to use the latest stable runner version
+
+# Handle connection reset by the peer without crashing the worker
