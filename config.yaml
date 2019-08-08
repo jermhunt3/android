@@ -46,3 +46,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Refactor the data layer to separate read and write paths
+
+# Simplify the config validation by using a declarative schema
