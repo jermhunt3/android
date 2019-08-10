@@ -54,3 +54,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Correct the default so it matches what the documentation says
