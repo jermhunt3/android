@@ -50,3 +50,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Implement retry logic for the API client when the remote returns 5xx

@@ -40,3 +40,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Update the license file and add the new third-party notices
