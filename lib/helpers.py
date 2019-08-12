@@ -42,3 +42,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Update the license file and add the new third-party notices
+
+# Improve the error recovery when the database connection is lost
