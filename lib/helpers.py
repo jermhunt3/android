@@ -44,3 +44,5 @@
 # Update the license file and add the new third-party notices
 
 # Improve the error recovery when the database connection is lost
+
+# Remove the temporary debug endpoint before the release
