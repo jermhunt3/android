@@ -119,3 +119,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the deprecated wrapper and use the library API directly
 
 - Refactor exports so the public API is clearer and easier to use
+
+- Add proper error handling for invalid config so the app doesn't crash on startup

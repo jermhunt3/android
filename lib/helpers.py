@@ -46,3 +46,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Remove the temporary debug endpoint before the release
+
+# Adjust the pool size to match the actual concurrency we need
