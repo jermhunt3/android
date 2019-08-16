@@ -48,3 +48,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Correct the timestamp format to use ISO 8601 for consistency
