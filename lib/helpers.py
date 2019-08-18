@@ -50,3 +50,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Simplify the CLI by merging the two similar subcommands into one
