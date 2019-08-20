@@ -123,3 +123,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add proper error handling for invalid config so the app doesn't crash on startup
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Support both YAML and JSON config formats for flexibility

@@ -50,3 +50,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Support passing secrets via a separate file for security
