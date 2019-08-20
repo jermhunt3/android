@@ -66,3 +66,6 @@
 
 ## 2019-08-06
 - Fix the encoding issue when reading config files with non-ASCII
+
+## 2019-08-20
+- Update documentation to reflect the new API and usage examples
