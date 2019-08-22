@@ -125,3 +125,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Support both YAML and JSON config formats for flexibility
+
+- Remove deprecated CLI flag and update docs to use the new option

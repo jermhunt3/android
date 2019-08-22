@@ -70,3 +70,5 @@
 # Update the contributing guide with the new review process
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix race condition in the cache that could return stale data under load

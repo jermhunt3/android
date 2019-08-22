@@ -52,3 +52,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Improve performance by caching the result of the expensive lookup
