@@ -72,3 +72,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Fix race condition in the cache that could return stale data under load
+
+# Fix incorrect type hint that was causing mypy to fail in CI
