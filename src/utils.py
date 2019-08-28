@@ -74,3 +74,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Handle the redirect response and follow it to get the final resource
