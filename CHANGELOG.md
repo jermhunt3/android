@@ -69,3 +69,6 @@
 
 ## 2019-08-20
 - Update documentation to reflect the new API and usage examples
+
+## 2019-08-28
+- Add integration test that covers the full flow from request to response
