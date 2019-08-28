@@ -54,3 +54,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Improve performance by caching the result of the expensive lookup
+
+# Refactor error handling to use a custom exception hierarchy
