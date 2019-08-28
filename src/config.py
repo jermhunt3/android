@@ -64,3 +64,5 @@
 # Support environment-specific overrides via separate config files
 
 # Add integration tests for the new export endpoint
+
+# Bump the library version and pin the dependency in requirements
