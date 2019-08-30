@@ -75,3 +75,6 @@
 
 ## 2019-08-28
 - Support config reload without restart via SIGHUP or file watch
+
+## 2019-08-30
+- Update dependencies and resolve compatibility warning from pytest
