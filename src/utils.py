@@ -76,3 +76,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Handle the redirect response and follow it to get the final resource
+
+# Handle timeout gracefully and return a clear error to the caller
