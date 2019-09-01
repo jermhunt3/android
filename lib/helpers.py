@@ -56,3 +56,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Simplify the auth flow by using a single token source
