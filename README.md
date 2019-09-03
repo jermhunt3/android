@@ -129,3 +129,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove deprecated CLI flag and update docs to use the new option
 
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+- Handle connection reset by the peer without crashing the worker
