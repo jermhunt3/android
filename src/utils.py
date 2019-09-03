@@ -78,3 +78,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement proper backoff with jitter for the retry logic

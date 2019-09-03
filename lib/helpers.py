@@ -58,3 +58,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Simplify the auth flow by using a single token source
+
+# Bump the library version and pin the dependency in requirements

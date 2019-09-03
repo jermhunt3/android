@@ -52,3 +52,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Support passing secrets via a separate file for security
+
+# Adjust the pool size to match the actual concurrency we need
