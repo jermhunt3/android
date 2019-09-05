@@ -56,3 +56,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Refactor the helper to accept an optional callback for progress

@@ -54,3 +54,5 @@
 # Support passing secrets via a separate file for security
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Support optional config file path via env var for easier deployment
