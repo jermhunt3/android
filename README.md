@@ -131,3 +131,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump version to 1.2.0 and add changelog entry for the new features
 
 - Handle connection reset by the peer without crashing the worker
+
+- Handle the redirect response and follow it to get the final resource

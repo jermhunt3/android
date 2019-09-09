@@ -58,3 +58,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Refactor the helper to accept an optional callback for progress
+
+# Bump the version and tag the release in the repo
