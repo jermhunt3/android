@@ -133,3 +133,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle connection reset by the peer without crashing the worker
 
 - Handle the redirect response and follow it to get the final resource
+
+- Add a unit test for the edge case when the list is empty
