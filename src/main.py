@@ -60,3 +60,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Bump the version and tag the release in the repo
+
+# Update the example config with all available options and comments

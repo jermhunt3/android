@@ -60,3 +60,5 @@
 # Simplify the auth flow by using a single token source
 
 # Bump the library version and pin the dependency in requirements
+
+# Fix the off-by-one error in the date range iterator
