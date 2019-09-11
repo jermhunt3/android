@@ -68,3 +68,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
