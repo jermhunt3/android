@@ -81,3 +81,6 @@
 
 ## 2019-09-11
 - Correct the docstring to match the actual behavior of the function
+
+## 2019-09-11
+- Clean up the formatting and run the linter on the changed files
