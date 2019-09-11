@@ -78,3 +78,6 @@
 
 ## 2019-08-30
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2019-09-11
+- Correct the docstring to match the actual behavior of the function
