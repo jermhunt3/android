@@ -135,3 +135,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the redirect response and follow it to get the final resource
 
 - Add a unit test for the edge case when the list is empty
+
+- Correct the logic that determined whether to use cache or not
