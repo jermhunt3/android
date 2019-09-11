@@ -62,3 +62,5 @@
 # Bump the version and tag the release in the repo
 
 # Update the example config with all available options and comments
+
+# Refactor config loading into a separate module for better testability
