@@ -84,3 +84,6 @@
 
 ## 2019-09-11
 - Clean up the formatting and run the linter on the changed files
+
+## 2019-09-13
+- Remove the feature flag now that the feature is fully rolled out

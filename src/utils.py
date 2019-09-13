@@ -86,3 +86,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Bump the library version and pin the dependency in requirements
