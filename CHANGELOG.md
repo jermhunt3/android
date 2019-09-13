@@ -87,3 +87,6 @@
 
 ## 2019-09-13
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2019-09-13
+- Refactor the data layer to separate read and write paths

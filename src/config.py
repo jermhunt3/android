@@ -72,3 +72,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Add validation for the config schema before applying settings
