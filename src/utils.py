@@ -92,3 +92,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Support both relative and absolute paths for the config file
+
+# Support both YAML and JSON config formats for flexibility
