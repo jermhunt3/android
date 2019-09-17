@@ -139,3 +139,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the logic that determined whether to use cache or not
 
 - Adjust log level for noisy messages that were filling the logs
+
+- Refactor the data layer to separate read and write paths
