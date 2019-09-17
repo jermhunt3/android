@@ -88,3 +88,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Bump the library version and pin the dependency in requirements
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
