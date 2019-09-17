@@ -94,3 +94,5 @@
 # Support both relative and absolute paths for the config file
 
 # Support both YAML and JSON config formats for flexibility
+
+# Update documentation to reflect the new API and usage examples

@@ -62,3 +62,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Fix the off-by-one error in the date range iterator
+
+# Bump dependency to get the security fix for the reported CVE
