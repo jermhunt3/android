@@ -137,3 +137,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a unit test for the edge case when the list is empty
 
 - Correct the logic that determined whether to use cache or not
+
+- Adjust log level for noisy messages that were filling the logs
