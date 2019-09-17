@@ -78,3 +78,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Add validation for the config schema before applying settings
