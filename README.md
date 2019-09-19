@@ -141,3 +141,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust log level for noisy messages that were filling the logs
 
 - Refactor the data layer to separate read and write paths
+
+- Simplify the config validation by using a declarative schema

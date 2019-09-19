@@ -80,3 +80,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Add validation for the config schema before applying settings
+
+# Update documentation to reflect the new API and usage examples

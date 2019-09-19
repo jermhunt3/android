@@ -64,3 +64,5 @@
 # Update the example config with all available options and comments
 
 # Refactor config loading into a separate module for better testability
+
+# Update the API docs with the new query parameters and examples
