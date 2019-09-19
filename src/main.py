@@ -66,3 +66,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Update the API docs with the new query parameters and examples
+
+# Correct the comparison that was using the wrong operator
