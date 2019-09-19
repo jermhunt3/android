@@ -96,3 +96,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Update documentation to reflect the new API and usage examples
+
+# Correct the docstring to match the actual behavior of the function
