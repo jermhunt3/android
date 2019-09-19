@@ -143,3 +143,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the data layer to separate read and write paths
 
 - Simplify the config validation by using a declarative schema
+
+- Bump the tool version and update the pre-commit hook config

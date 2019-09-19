@@ -68,3 +68,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Correct the comparison that was using the wrong operator
+
+# Correct the logic that determined whether to use cache or not
