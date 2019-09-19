@@ -90,3 +90,6 @@
 
 ## 2019-09-13
 - Refactor the data layer to separate read and write paths
+
+## 2019-09-19
+- Clean up the commented-out code that was left from debugging
