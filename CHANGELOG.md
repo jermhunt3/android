@@ -93,3 +93,6 @@
 
 ## 2019-09-19
 - Clean up the commented-out code that was left from debugging
+
+## 2019-09-21
+- Adjust default timeout value to prevent premature connection drops
