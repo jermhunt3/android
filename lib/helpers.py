@@ -64,3 +64,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Refactor the parser to use a proper state machine instead of regex

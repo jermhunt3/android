@@ -96,3 +96,6 @@
 
 ## 2019-09-21
 - Adjust default timeout value to prevent premature connection drops
+
+## 2019-09-25
+- Add proper error handling for invalid config so the app doesn't crash on startup
