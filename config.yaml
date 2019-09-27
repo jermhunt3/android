@@ -64,3 +64,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Refactor config loading into a separate module for better testability

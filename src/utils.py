@@ -98,3 +98,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Correct the docstring to match the actual behavior of the function
+
+# Bump the version and tag the release in the repo
