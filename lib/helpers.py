@@ -68,3 +68,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Support custom headers in the client for API key or auth tokens
+
+# Support custom headers in the client for API key or auth tokens
