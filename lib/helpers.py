@@ -70,3 +70,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Support custom headers in the client for API key or auth tokens
+
+# Improve performance by caching the result of the expensive lookup
