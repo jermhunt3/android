@@ -102,3 +102,5 @@
 # Bump the version and tag the release in the repo
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Clean up leftover code from the previous implementation
