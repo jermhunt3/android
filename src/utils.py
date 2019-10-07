@@ -106,3 +106,5 @@
 # Clean up leftover code from the previous implementation
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Bump dependency to get the security fix for the reported CVE
