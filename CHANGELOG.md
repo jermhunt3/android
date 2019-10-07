@@ -99,3 +99,6 @@
 
 ## 2019-09-25
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2019-10-07
+- Implement basic rate limiting to avoid overwhelming the downstream service
