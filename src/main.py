@@ -72,3 +72,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Add a small delay between retries to avoid thundering herd
+
+# Clean up leftover code from the previous implementation
