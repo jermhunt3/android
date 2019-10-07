@@ -102,3 +102,6 @@
 
 ## 2019-10-07
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2019-10-07
+- Implement basic rate limiting to avoid overwhelming the downstream service
