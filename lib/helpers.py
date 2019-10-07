@@ -74,3 +74,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Handle the case when the config file exists but is not readable
+
+# Handle timeout gracefully and return a clear error to the caller
