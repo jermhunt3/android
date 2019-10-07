@@ -104,3 +104,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Clean up leftover code from the previous implementation
+
+# Remove the feature flag now that the feature is fully rolled out
