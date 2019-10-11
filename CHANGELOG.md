@@ -108,3 +108,6 @@
 
 ## 2019-10-11
 - Refactor exports so the public API is clearer and easier to use
+
+## 2019-10-11
+- Support both YAML and JSON config formats for flexibility

@@ -147,3 +147,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the tool version and update the pre-commit hook config
 
 - Handle the case when the config file exists but is not readable
+
+- Bump the tool version and update the pre-commit hook config
