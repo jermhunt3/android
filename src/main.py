@@ -74,3 +74,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Clean up leftover code from the previous implementation
+
+# Improve the setup script to check for required tools before running

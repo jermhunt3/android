@@ -105,3 +105,6 @@
 
 ## 2019-10-07
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2019-10-11
+- Refactor exports so the public API is clearer and easier to use

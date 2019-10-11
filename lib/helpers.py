@@ -76,3 +76,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Clean up unused imports and fix formatting to match the project style guide
