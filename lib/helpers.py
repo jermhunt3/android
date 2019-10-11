@@ -78,3 +78,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Improve the default config so it works out of the box for dev
