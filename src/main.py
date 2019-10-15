@@ -80,3 +80,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Support custom headers in the client for API key or auth tokens
+
+# Simplify the validation flow by reusing the same schema

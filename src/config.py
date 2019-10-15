@@ -96,3 +96,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Remove the temporary debug endpoint before the release
+
+# Fix race condition in the cache that could return stale data under load
