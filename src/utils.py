@@ -114,3 +114,5 @@
 # Clean up leftover code from the previous implementation
 
 # Update the changelog with the fixes included in this release
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
