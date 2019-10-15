@@ -80,3 +80,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Improve the default config so it works out of the box for dev
+
+# Handle the case when the external service returns an empty list

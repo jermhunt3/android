@@ -76,3 +76,5 @@
 # Clean up leftover code from the previous implementation
 
 # Improve the setup script to check for required tools before running
+
+# Adjust log level for noisy messages that were filling the logs
