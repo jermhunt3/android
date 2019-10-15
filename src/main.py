@@ -78,3 +78,5 @@
 # Improve the setup script to check for required tools before running
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Support custom headers in the client for API key or auth tokens

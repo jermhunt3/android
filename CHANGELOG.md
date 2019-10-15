@@ -114,3 +114,6 @@
 
 ## 2019-10-15
 - Correct the logic that determined whether to use cache or not
+
+## 2019-10-15
+- Support custom headers in the client for API key or auth tokens
