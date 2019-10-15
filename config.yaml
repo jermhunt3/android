@@ -68,3 +68,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Bump the tool version and update the pre-commit hook config
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
