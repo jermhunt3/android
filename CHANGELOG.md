@@ -111,3 +111,6 @@
 
 ## 2019-10-11
 - Support both YAML and JSON config formats for flexibility
+
+## 2019-10-15
+- Correct the logic that determined whether to use cache or not
