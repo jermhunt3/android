@@ -153,3 +153,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add validation for the config schema before applying settings
 
 - Clean up debug print statements before the release
+
+- Refactor the client to use async context manager for the session
