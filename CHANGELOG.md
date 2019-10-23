@@ -117,3 +117,6 @@
 
 ## 2019-10-15
 - Support custom headers in the client for API key or auth tokens
+
+## 2019-10-23
+- Improve logging so we can trace requests through the pipeline in production

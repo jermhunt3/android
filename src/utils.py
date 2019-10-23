@@ -118,3 +118,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Fix bug where the parser would hang on malformed input
+
+# Correct the default value for the feature flag in production
