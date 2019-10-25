@@ -120,3 +120,6 @@
 
 ## 2019-10-23
 - Improve logging so we can trace requests through the pipeline in production
+
+## 2019-10-25
+- Adjust the batch size to reduce memory usage on large inputs

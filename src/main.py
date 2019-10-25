@@ -82,3 +82,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Simplify the validation flow by reusing the same schema
+
+# Implement proper cleanup of resources when the process receives SIGTERM
