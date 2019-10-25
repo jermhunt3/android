@@ -84,3 +84,5 @@
 # Handle the case when the external service returns an empty list
 
 # Clean up debug print statements before the release
+
+# Simplify the dependency injection so it's easier to mock in tests
