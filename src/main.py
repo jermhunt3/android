@@ -84,3 +84,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Support passing secrets via a separate file for security
