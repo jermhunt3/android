@@ -88,3 +88,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Fix the memory leak in the long-running worker process
+
+# Bump the Docker base image to get the latest security patches

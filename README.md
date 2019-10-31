@@ -157,3 +157,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the client to use async context manager for the session
 
 - Fix the memory leak in the long-running worker process
+
+- Add a unit test for the edge case when the list is empty

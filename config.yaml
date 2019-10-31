@@ -78,3 +78,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Adjust log level for noisy messages that were filling the logs
