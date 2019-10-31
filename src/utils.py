@@ -120,3 +120,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Correct the default value for the feature flag in production
+
+# Handle connection reset by the peer without crashing the worker

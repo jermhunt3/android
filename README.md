@@ -155,3 +155,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up debug print statements before the release
 
 - Refactor the client to use async context manager for the session
+
+- Fix the memory leak in the long-running worker process
