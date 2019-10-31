@@ -126,3 +126,6 @@
 
 ## 2019-10-31
 - Update documentation to reflect the new API and usage examples
+
+## 2019-10-31
+- Remove the feature flag now that the feature is fully rolled out
