@@ -123,3 +123,6 @@
 
 ## 2019-10-25
 - Adjust the batch size to reduce memory usage on large inputs
+
+## 2019-10-31
+- Update documentation to reflect the new API and usage examples

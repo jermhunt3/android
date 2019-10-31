@@ -76,3 +76,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve performance by caching the result of the expensive lookup
+
+# Support config reload without restart via SIGHUP or file watch
