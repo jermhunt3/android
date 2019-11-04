@@ -80,3 +80,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Adjust the pool size to match the actual concurrency we need
