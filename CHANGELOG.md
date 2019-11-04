@@ -129,3 +129,6 @@
 
 ## 2019-10-31
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2019-11-04
+- Correct the docstring to match the actual behavior of the function

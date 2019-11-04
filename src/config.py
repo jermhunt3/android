@@ -108,3 +108,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Correct the default value for the feature flag in production
+
+# Support optional config file path via env var for easier deployment
