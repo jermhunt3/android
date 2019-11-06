@@ -126,3 +126,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Correct the docstring to match the actual behavior of the function
+
+# Simplify the build script by using the same steps for dev and prod
