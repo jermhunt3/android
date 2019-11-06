@@ -124,3 +124,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Improve the error recovery when the database connection is lost
+
+# Correct the docstring to match the actual behavior of the function
