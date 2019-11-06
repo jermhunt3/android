@@ -122,3 +122,5 @@
 # Correct the default value for the feature flag in production
 
 # Handle connection reset by the peer without crashing the worker
+
+# Improve the error recovery when the database connection is lost
