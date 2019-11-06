@@ -88,3 +88,5 @@
 # Support passing secrets via a separate file for security
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Remove the unused parameter that was left from an old refactor
