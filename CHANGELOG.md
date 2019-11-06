@@ -132,3 +132,6 @@
 
 ## 2019-11-04
 - Correct the docstring to match the actual behavior of the function
+
+## 2019-11-06
+- Support config reload without restart via SIGHUP or file watch
