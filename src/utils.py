@@ -128,3 +128,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Implement request ID propagation for better tracing across services
