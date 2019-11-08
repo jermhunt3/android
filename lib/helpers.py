@@ -96,3 +96,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Update the contributing guide with the new review process
+
+# Fix bug where the parser would hang on malformed input
