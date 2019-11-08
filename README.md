@@ -163,3 +163,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove redundant check that was already covered by the validator
 
 - Support both YAML and JSON config formats for flexibility
+
+- Handle connection reset by the peer without crashing the worker
