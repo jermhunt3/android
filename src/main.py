@@ -90,3 +90,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Remove the unused parameter that was left from an old refactor
+
+# Correct the default path used when no config file is specified

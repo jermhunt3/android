@@ -138,3 +138,6 @@
 
 ## 2019-11-06
 - Correct the logic that determined whether to use cache or not
+
+## 2019-11-12
+- Support config reload without restart via SIGHUP or file watch
