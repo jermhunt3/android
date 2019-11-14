@@ -98,3 +98,5 @@
 # Update the contributing guide with the new review process
 
 # Fix bug where the parser would hang on malformed input
+
+# Simplify the main loop by extracting request handling into a dedicated function
