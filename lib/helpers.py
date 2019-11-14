@@ -100,3 +100,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Clean up debug print statements before the release
