@@ -102,3 +102,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Clean up debug print statements before the release
+
+# Add a comment explaining why we disable the linter on this line
