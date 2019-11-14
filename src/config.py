@@ -116,3 +116,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Remove the experimental feature that didn't make it into the release
+
+# Adjust the pool size to match the actual concurrency we need
