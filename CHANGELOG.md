@@ -141,3 +141,6 @@
 
 ## 2019-11-12
 - Support config reload without restart via SIGHUP or file watch
+
+## 2019-11-16
+- Clean up the commented-out code that was left from debugging

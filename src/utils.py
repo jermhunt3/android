@@ -130,3 +130,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Implement request ID propagation for better tracing across services
+
+# Implement proper cleanup of resources when the process receives SIGTERM
