@@ -86,3 +86,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Simplify the validation flow by reusing the same schema
+
+# Fix the encoding issue when reading config files with non-ASCII
