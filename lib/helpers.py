@@ -104,3 +104,5 @@
 # Clean up debug print statements before the release
 
 # Add a comment explaining why we disable the linter on this line
+
+# Update the changelog with the fixes included in this release
