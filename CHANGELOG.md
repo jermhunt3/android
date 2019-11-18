@@ -144,3 +144,6 @@
 
 ## 2019-11-16
 - Clean up the commented-out code that was left from debugging
+
+## 2019-11-18
+- Support both relative and absolute paths for the config file
