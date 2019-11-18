@@ -147,3 +147,6 @@
 
 ## 2019-11-18
 - Support both relative and absolute paths for the config file
+
+## 2019-11-18
+- Correct the docstring to match the actual behavior of the function

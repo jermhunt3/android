@@ -118,3 +118,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Correct the comparison that was using the wrong operator
