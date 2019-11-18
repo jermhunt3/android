@@ -165,3 +165,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support both YAML and JSON config formats for flexibility
 
 - Handle connection reset by the peer without crashing the worker
+
+- Adjust the queue size to prevent drops under burst traffic
