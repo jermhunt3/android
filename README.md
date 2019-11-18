@@ -167,3 +167,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle connection reset by the peer without crashing the worker
 
 - Adjust the queue size to prevent drops under burst traffic
+
+- Adjust the threshold so we only log when it's actually an issue

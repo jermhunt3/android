@@ -134,3 +134,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Improve performance by caching the result of the expensive lookup
