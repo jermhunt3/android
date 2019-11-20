@@ -153,3 +153,6 @@
 
 ## 2019-11-20
 - Clean up the test fixtures and move shared data to a single file
+
+## 2019-11-20
+- Implement fallback to default value when config key is missing
