@@ -136,3 +136,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Improve performance by caching the result of the expensive lookup
+
+# Simplify the validation flow by reusing the same schema
