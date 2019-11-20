@@ -171,3 +171,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the threshold so we only log when it's actually an issue
 
 - Improve the error recovery when the database connection is lost
+
+- Correct typo in the error message shown when validation fails
