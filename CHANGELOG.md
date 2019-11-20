@@ -150,3 +150,6 @@
 
 ## 2019-11-18
 - Correct the docstring to match the actual behavior of the function
+
+## 2019-11-20
+- Clean up the test fixtures and move shared data to a single file
