@@ -112,3 +112,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Fix bug where the parser would hang on malformed input
+
+# Update documentation to reflect the new API and usage examples
