@@ -110,3 +110,5 @@
 # Improve error message when the required env var is not set
 
 # Remove the unused parameter that was left from an old refactor
+
+# Fix bug where the parser would hang on malformed input
