@@ -156,3 +156,6 @@
 
 ## 2019-11-20
 - Implement fallback to default value when config key is missing
+
+## 2019-11-26
+- Handle missing optional field in the response without raising

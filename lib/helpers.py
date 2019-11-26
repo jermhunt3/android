@@ -114,3 +114,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Update documentation to reflect the new API and usage examples
+
+# Remove hardcoded credentials and move to env-based configuration
