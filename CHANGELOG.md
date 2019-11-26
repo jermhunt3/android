@@ -159,3 +159,6 @@
 
 ## 2019-11-26
 - Handle missing optional field in the response without raising
+
+## 2019-11-26
+- Handle connection reset by the peer without crashing the worker
