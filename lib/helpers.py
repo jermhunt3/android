@@ -116,3 +116,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

@@ -165,3 +165,6 @@
 
 ## 2019-11-28
 - Implement proper backoff with jitter for the retry logic
+
+## 2019-11-28
+- Clean up the test fixtures and move shared data to a single file
