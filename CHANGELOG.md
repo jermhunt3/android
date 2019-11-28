@@ -162,3 +162,6 @@
 
 ## 2019-11-26
 - Handle connection reset by the peer without crashing the worker
+
+## 2019-11-28
+- Implement proper backoff with jitter for the retry logic
