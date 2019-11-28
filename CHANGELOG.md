@@ -168,3 +168,6 @@
 
 ## 2019-11-28
 - Clean up the test fixtures and move shared data to a single file
+
+## 2019-11-28
+- Handle missing optional field in the response without raising

@@ -98,3 +98,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Correct the default value for the feature flag in production
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
