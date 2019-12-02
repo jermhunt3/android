@@ -96,3 +96,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix the memory leak in the long-running worker process
