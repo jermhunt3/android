@@ -122,3 +122,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
