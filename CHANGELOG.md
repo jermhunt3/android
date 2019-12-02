@@ -171,3 +171,6 @@
 
 ## 2019-11-28
 - Handle missing optional field in the response without raising
+
+## 2019-12-02
+- Bump version to 1.2.0 and add changelog entry for the new features
