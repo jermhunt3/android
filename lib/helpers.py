@@ -120,3 +120,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Fix the off-by-one error in the date range iterator
+
+# Correct the default so it matches what the documentation says
