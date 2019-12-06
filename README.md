@@ -175,3 +175,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct typo in the error message shown when validation fails
 
 - Simplify the validation flow by reusing the same schema
+
+- Adjust the queue size to prevent drops under burst traffic
