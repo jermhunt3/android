@@ -106,3 +106,5 @@
 # Handle missing optional field in the response without raising
 
 # Update the example config with all available options and comments
+
+# Improve error message when the required env var is not set
