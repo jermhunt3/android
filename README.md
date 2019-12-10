@@ -177,3 +177,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the validation flow by reusing the same schema
 
 - Adjust the queue size to prevent drops under burst traffic
+
+- Refactor error handling to use a custom exception hierarchy
