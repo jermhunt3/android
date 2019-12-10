@@ -104,3 +104,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Handle missing optional field in the response without raising
+
+# Update the example config with all available options and comments

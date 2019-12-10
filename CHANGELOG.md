@@ -174,3 +174,6 @@
 
 ## 2019-12-02
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+## 2019-12-10
+- Correct the timestamp format to use ISO 8601 for consistency
