@@ -108,3 +108,5 @@
 # Update the example config with all available options and comments
 
 # Improve error message when the required env var is not set
+
+# Improve the default config so it works out of the box for dev
