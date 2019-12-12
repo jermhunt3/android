@@ -180,3 +180,6 @@
 
 ## 2019-12-12
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2019-12-12
+- Adjust the threshold so we only log when it's actually an issue
