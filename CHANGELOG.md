@@ -177,3 +177,6 @@
 
 ## 2019-12-10
 - Correct the timestamp format to use ISO 8601 for consistency
+
+## 2019-12-12
+- Simplify the main loop by extracting request handling into a dedicated function
