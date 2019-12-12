@@ -122,3 +122,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Correct the default so it matches what the documentation says
+
+# Simplify the config merge logic so overrides are predictable
