@@ -128,3 +128,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Simplify the config merge logic so overrides are predictable
