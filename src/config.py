@@ -134,3 +134,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Bump the CI image to use the latest stable runner version
+
+# Adjust log level for noisy messages that were filling the logs

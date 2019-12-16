@@ -114,3 +114,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Support environment-specific overrides via separate config files
+
+# Support custom headers in the client for API key or auth tokens
