@@ -102,3 +102,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Handle connection reset by the peer without crashing the worker
+
+# Simplify the build script by using the same steps for dev and prod
