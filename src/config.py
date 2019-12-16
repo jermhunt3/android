@@ -132,3 +132,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Clean up the commented-out code that was left from debugging
+
+# Bump the CI image to use the latest stable runner version

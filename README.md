@@ -181,3 +181,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor error handling to use a custom exception hierarchy
 
 - Clean up debug print statements before the release
+
+- Adjust the queue size to prevent drops under burst traffic
