@@ -183,3 +183,6 @@
 
 ## 2019-12-12
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2019-12-18
+- Fix incorrect type hint that was causing mypy to fail in CI
