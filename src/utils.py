@@ -156,3 +156,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Handle the duplicate key case by merging the values instead of failing

@@ -116,3 +116,5 @@
 # Support environment-specific overrides via separate config files
 
 # Support custom headers in the client for API key or auth tokens
+
+# Improve test coverage for the helpers module to above 90%
