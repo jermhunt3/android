@@ -186,3 +186,6 @@
 
 ## 2019-12-18
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2019-12-18
+- Support passing options through the config file as well as CLI

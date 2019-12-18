@@ -126,3 +126,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Clean up debug print statements before the release
+
+# Fix the ordering of middleware so auth runs before the handler
