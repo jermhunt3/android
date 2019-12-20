@@ -128,3 +128,5 @@
 # Clean up debug print statements before the release
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Support passing options through the config file as well as CLI

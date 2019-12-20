@@ -136,3 +136,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Update dependencies and resolve compatibility warning from pytest
