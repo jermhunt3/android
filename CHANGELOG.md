@@ -192,3 +192,6 @@
 
 ## 2019-12-24
 - Correct the default path used when no config file is specified
+
+## 2019-12-24
+- Clean up debug print statements before the release
