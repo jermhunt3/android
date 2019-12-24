@@ -106,3 +106,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Add integration tests for the new export endpoint
+
+# Adjust the batch size to reduce memory usage on large inputs
