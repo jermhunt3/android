@@ -189,3 +189,6 @@
 
 ## 2019-12-18
 - Support passing options through the config file as well as CLI
+
+## 2019-12-24
+- Correct the default path used when no config file is specified
