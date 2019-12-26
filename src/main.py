@@ -120,3 +120,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Remove hardcoded credentials and move to env-based configuration
