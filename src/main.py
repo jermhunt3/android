@@ -124,3 +124,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Remove deprecated CLI flag and update docs to use the new option

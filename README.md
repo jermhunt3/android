@@ -185,3 +185,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the queue size to prevent drops under burst traffic
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Correct the default path used when no config file is specified
