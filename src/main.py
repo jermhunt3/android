@@ -122,3 +122,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Fix incorrect type hint that was causing mypy to fail in CI

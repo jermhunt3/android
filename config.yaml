@@ -110,3 +110,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement a simple health check endpoint for the load balancer
