@@ -126,3 +126,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Improve the CLI help text so it's clear how to use each option

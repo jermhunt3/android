@@ -189,3 +189,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the default path used when no config file is specified
 
 - Clean up the formatting and run the linter on the changed files
+
+- Clean up leftover code from the previous implementation
