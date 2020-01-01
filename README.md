@@ -187,3 +187,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the startup time by lazy-loading the heavy modules
 
 - Correct the default path used when no config file is specified
+
+- Clean up the formatting and run the linter on the changed files

@@ -195,3 +195,6 @@
 
 ## 2019-12-24
 - Clean up debug print statements before the release
+
+## 2020-01-01
+- Support both relative and absolute paths for the config file
