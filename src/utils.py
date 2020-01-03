@@ -166,3 +166,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Implement proper cleanup of resources when the process receives SIGTERM

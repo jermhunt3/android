@@ -191,3 +191,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the formatting and run the linter on the changed files
 
 - Clean up leftover code from the previous implementation
+
+- Improve logging so we can trace requests through the pipeline in production
