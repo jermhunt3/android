@@ -170,3 +170,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Support loading config from multiple files with later overriding earlier
+
+# Implement proper backoff with jitter for the retry logic

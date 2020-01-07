@@ -128,3 +128,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Support optional config file path via env var for easier deployment
