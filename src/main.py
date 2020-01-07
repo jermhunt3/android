@@ -130,3 +130,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Support optional config file path via env var for easier deployment
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
