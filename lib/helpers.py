@@ -132,3 +132,5 @@
 # Support passing options through the config file as well as CLI
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Fix the memory leak in the long-running worker process
