@@ -142,3 +142,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Implement request ID propagation for better tracing across services
+
+# Simplify the build script by using the same steps for dev and prod

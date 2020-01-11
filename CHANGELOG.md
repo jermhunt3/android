@@ -201,3 +201,6 @@
 
 ## 2020-01-11
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2020-01-11
+- Bump the CI image to use the latest stable runner version
