@@ -138,3 +138,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Fix the off-by-one error in the date range iterator
