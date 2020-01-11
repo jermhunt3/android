@@ -198,3 +198,6 @@
 
 ## 2020-01-01
 - Support both relative and absolute paths for the config file
+
+## 2020-01-11
+- Handle the duplicate key case by merging the values instead of failing
