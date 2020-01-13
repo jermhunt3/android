@@ -134,3 +134,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Fix the memory leak in the long-running worker process
+
+# Clean up leftover code from the previous implementation
