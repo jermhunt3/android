@@ -140,3 +140,5 @@
 # Support environment-specific overrides via separate config files
 
 # Implement fallback to default value when config key is missing
+
+# Clean up duplicate logic between the sync and async code paths

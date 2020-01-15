@@ -199,3 +199,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the logic that determined whether to use cache or not
 
 - Fix the memory leak in the long-running worker process
+
+- Update the API docs with the new query parameters and examples

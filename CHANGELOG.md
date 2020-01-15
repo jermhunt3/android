@@ -213,3 +213,6 @@
 
 ## 2020-01-15
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2020-01-15
+- Remove the feature flag now that the feature is fully rolled out
