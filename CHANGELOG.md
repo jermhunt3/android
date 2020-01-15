@@ -210,3 +210,6 @@
 
 ## 2020-01-15
 - Refactor the client to use async context manager for the session
+
+## 2020-01-15
+- Remove hardcoded credentials and move to env-based configuration
