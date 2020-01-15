@@ -138,3 +138,5 @@
 # Clean up leftover code from the previous implementation
 
 # Support environment-specific overrides via separate config files
+
+# Implement fallback to default value when config key is missing
