@@ -144,3 +144,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Bump the library version and pin the dependency in requirements

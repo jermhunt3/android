@@ -197,3 +197,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the TODO comments that were already addressed
 
 - Correct the logic that determined whether to use cache or not
+
+- Fix the memory leak in the long-running worker process

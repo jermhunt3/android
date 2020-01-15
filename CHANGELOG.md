@@ -207,3 +207,6 @@
 
 ## 2020-01-13
 - Correct the default so it matches what the documentation says
+
+## 2020-01-15
+- Refactor the client to use async context manager for the session
