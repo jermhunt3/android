@@ -122,3 +122,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Update dependencies and resolve compatibility warning from pytest
