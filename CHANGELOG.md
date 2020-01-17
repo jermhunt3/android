@@ -216,3 +216,6 @@
 
 ## 2020-01-15
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2020-01-17
+- Handle timeout gracefully and return a clear error to the caller

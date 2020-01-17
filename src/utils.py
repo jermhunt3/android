@@ -176,3 +176,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Fix race condition in the cache that could return stale data under load
+
+# Bump dependency to get the security fix for the reported CVE
