@@ -132,3 +132,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Handle connection reset by the peer without crashing the worker
