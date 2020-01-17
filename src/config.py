@@ -146,3 +146,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Bump the library version and pin the dependency in requirements
+
+# Implement proper cleanup of resources when the process receives SIGTERM
