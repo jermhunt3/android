@@ -201,3 +201,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the memory leak in the long-running worker process
 
 - Update the API docs with the new query parameters and examples
+
+- Simplify the auth flow by using a single token source
