@@ -180,3 +180,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Handle the case when the external service returns an empty list

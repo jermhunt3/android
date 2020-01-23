@@ -134,3 +134,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Handle connection reset by the peer without crashing the worker
+
+# Adjust buffer size for the stream reader to reduce memory usage
