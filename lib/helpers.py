@@ -144,3 +144,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Add validation for the config schema before applying settings
+
+# Refactor utils to use a single source of truth for default values

@@ -148,3 +148,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Add a note in the README about the breaking change in 2.0
