@@ -142,3 +142,5 @@
 # Implement fallback to default value when config key is missing
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Add validation for the config schema before applying settings
