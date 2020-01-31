@@ -138,3 +138,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Correct the comparison that was using the wrong operator
+
+# Remove deprecated CLI flag and update docs to use the new option
