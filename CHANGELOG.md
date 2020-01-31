@@ -219,3 +219,6 @@
 
 ## 2020-01-17
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2020-01-31
+- Add a small delay between retries to avoid thundering herd

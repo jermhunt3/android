@@ -205,3 +205,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the auth flow by using a single token source
 
 - Implement retry logic for the API client when the remote returns 5xx
+
+- Implement proper cleanup of resources when the process receives SIGTERM
