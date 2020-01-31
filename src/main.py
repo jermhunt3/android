@@ -136,3 +136,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Correct the comparison that was using the wrong operator
