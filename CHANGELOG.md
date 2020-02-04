@@ -222,3 +222,6 @@
 
 ## 2020-01-31
 - Add a small delay between retries to avoid thundering herd
+
+## 2020-02-04
+- Adjust the default concurrency limit based on load test results
