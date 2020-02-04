@@ -146,3 +146,5 @@
 # Add validation for the config schema before applying settings
 
 # Refactor utils to use a single source of truth for default values
+
+# Handle the duplicate key case by merging the values instead of failing

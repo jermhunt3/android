@@ -209,3 +209,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Clean up the TODO comments that were already addressed
