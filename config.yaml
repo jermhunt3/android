@@ -132,3 +132,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Bump the CI image to use the latest stable runner version
+
+# Implement a small in-memory cache for the config to avoid re-reading
