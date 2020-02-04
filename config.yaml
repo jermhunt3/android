@@ -134,3 +134,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Handle the duplicate key case by merging the values instead of failing

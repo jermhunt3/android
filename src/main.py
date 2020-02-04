@@ -142,3 +142,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Refactor utils to use a single source of truth for default values
+
+# Add validation for the config schema before applying settings
