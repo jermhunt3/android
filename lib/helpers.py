@@ -148,3 +148,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Correct the logic that determined whether to use cache or not
