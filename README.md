@@ -211,3 +211,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the test fixtures and move shared data to a single file
 
 - Clean up the TODO comments that were already addressed
+
+- Remove hardcoded credentials and move to env-based configuration
