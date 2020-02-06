@@ -144,3 +144,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Add validation for the config schema before applying settings
+
+# Clean up leftover code from the previous implementation
