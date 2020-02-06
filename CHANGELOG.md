@@ -225,3 +225,6 @@
 
 ## 2020-02-04
 - Adjust the default concurrency limit based on load test results
+
+## 2020-02-06
+- Support passing options through the config file as well as CLI
