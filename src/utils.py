@@ -186,3 +186,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Handle the partial write case and retry the remaining bytes
+
+# Simplify the main loop by extracting request handling into a dedicated function

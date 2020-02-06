@@ -150,3 +150,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Correct the logic that determined whether to use cache or not
+
+# Update the deployment docs with the new environment variables
