@@ -154,3 +154,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Clean up debug print statements before the release
+
+# Correct the comparison that was using the wrong operator

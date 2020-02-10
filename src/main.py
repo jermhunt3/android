@@ -146,3 +146,5 @@
 # Add validation for the config schema before applying settings
 
 # Clean up leftover code from the previous implementation
+
+# Handle edge case when the response body is empty but status is 200
