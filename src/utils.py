@@ -188,3 +188,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Adjust timeout and retry settings based on production observations
