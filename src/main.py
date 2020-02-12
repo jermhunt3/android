@@ -152,3 +152,5 @@
 # Add validation for the config schema before applying settings
 
 # Update the example config with all available options and comments
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

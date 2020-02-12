@@ -190,3 +190,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Adjust timeout and retry settings based on production observations
+
+# Update README with installation steps and environment variable documentation

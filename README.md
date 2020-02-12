@@ -215,3 +215,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove hardcoded credentials and move to env-based configuration
 
 - Adjust the queue size to prevent drops under burst traffic
+
+- Bump dependency to get the security fix for the reported CVE
