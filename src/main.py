@@ -150,3 +150,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Add validation for the config schema before applying settings
+
+# Update the example config with all available options and comments
