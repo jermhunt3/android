@@ -217,3 +217,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the queue size to prevent drops under burst traffic
 
 - Bump dependency to get the security fix for the reported CVE
+
+- Add a small delay between retries to avoid thundering herd
