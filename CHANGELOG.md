@@ -228,3 +228,6 @@
 
 ## 2020-02-06
 - Support passing options through the config file as well as CLI
+
+## 2020-02-12
+- Remove deprecated CLI flag and update docs to use the new option
