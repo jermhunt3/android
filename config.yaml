@@ -146,3 +146,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Bump version to 1.2.0 and add changelog entry for the new features

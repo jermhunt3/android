@@ -219,3 +219,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump dependency to get the security fix for the reported CVE
 
 - Add a small delay between retries to avoid thundering herd
+
+- Add a unit test for the edge case when the list is empty
