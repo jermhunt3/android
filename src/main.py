@@ -156,3 +156,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Bump the library version and pin the dependency in requirements
+
+# Refactor the client to use async context manager for the session
