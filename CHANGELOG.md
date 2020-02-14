@@ -231,3 +231,6 @@
 
 ## 2020-02-12
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2020-02-14
+- Handle timeout gracefully and return a clear error to the caller

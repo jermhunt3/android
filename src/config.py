@@ -156,3 +156,5 @@
 # Clean up debug print statements before the release
 
 # Correct the comparison that was using the wrong operator
+
+# Simplify the main loop by extracting request handling into a dedicated function
