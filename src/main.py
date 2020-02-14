@@ -154,3 +154,5 @@
 # Update the example config with all available options and comments
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Bump the library version and pin the dependency in requirements

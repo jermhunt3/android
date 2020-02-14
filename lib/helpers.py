@@ -154,3 +154,5 @@
 # Update the deployment docs with the new environment variables
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Update the contributing guide with the new review process
