@@ -234,3 +234,6 @@
 
 ## 2020-02-14
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2020-02-18
+- Refactor utils to use a single source of truth for default values
