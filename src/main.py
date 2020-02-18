@@ -158,3 +158,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Refactor the client to use async context manager for the session
+
+# Simplify the config merge logic so overrides are predictable

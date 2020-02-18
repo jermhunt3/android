@@ -221,3 +221,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a small delay between retries to avoid thundering herd
 
 - Add a unit test for the edge case when the list is empty
+
+- Handle missing optional field in the response without raising

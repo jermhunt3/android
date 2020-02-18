@@ -160,3 +160,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Implement request ID propagation for better tracing across services
+
+# Correct the comparison that was using the wrong operator
