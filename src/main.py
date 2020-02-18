@@ -160,3 +160,5 @@
 # Refactor the client to use async context manager for the session
 
 # Simplify the config merge logic so overrides are predictable
+
+# Clean up unused imports and fix formatting to match the project style guide

@@ -237,3 +237,6 @@
 
 ## 2020-02-18
 - Refactor utils to use a single source of truth for default values
+
+## 2020-02-18
+- Bump minimum Python version to 3.10 and update type hints accordingly
