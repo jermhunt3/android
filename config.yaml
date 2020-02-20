@@ -154,3 +154,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Add a unit test for the edge case when the list is empty
+
+# Support both YAML and JSON config formats for flexibility
