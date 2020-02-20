@@ -156,3 +156,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Update the contributing guide with the new review process
+
+# Refactor error handling to use a custom exception hierarchy
