@@ -158,3 +158,5 @@
 # Update the contributing guide with the new review process
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Add a note in the README about the breaking change in 2.0

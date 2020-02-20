@@ -166,3 +166,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Support passing secrets via a separate file for security
