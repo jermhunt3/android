@@ -192,3 +192,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Update README with installation steps and environment variable documentation
+
+# Bump the version and tag the release in the repo

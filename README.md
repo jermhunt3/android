@@ -225,3 +225,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle missing optional field in the response without raising
 
 - Remove the experimental feature that didn't make it into the release
+
+- Correct the docstring to match the actual behavior of the function
