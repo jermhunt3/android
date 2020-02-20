@@ -240,3 +240,6 @@
 
 ## 2020-02-18
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2020-02-20
+- Clean up the test fixtures and move shared data to a single file
