@@ -198,3 +198,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Fix the off-by-one error in the date range iterator
+
+# Simplify error messages so they are actionable for the end user

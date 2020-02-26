@@ -164,3 +164,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Implement request ID propagation for better tracing across services
+
+# Support custom headers in the client for API key or auth tokens
