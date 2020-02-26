@@ -196,3 +196,5 @@
 # Bump the version and tag the release in the repo
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Fix the off-by-one error in the date range iterator

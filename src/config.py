@@ -170,3 +170,5 @@
 # Support passing secrets via a separate file for security
 
 # Add a note in the README about the breaking change in 2.0
+
+# Handle the redirect response and follow it to get the final resource
