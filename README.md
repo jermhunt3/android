@@ -227,3 +227,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the experimental feature that didn't make it into the release
 
 - Correct the docstring to match the actual behavior of the function
+
+- Implement a small in-memory cache for the config to avoid re-reading
