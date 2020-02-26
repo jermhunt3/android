@@ -200,3 +200,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Simplify error messages so they are actionable for the end user
+
+# Support both YAML and JSON config formats for flexibility
