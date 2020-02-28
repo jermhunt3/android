@@ -229,3 +229,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the docstring to match the actual behavior of the function
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Fix the memory leak in the long-running worker process

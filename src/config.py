@@ -176,3 +176,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Support optional config file path via env var for easier deployment
+
+# Support both YAML and JSON config formats for flexibility
