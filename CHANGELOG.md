@@ -246,3 +246,6 @@
 
 ## 2020-02-28
 - Bump the tool version and update the pre-commit hook config
+
+## 2020-02-28
+- Implement request ID propagation for better tracing across services

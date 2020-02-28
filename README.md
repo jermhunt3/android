@@ -231,3 +231,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Fix the memory leak in the long-running worker process
+
+- Implement basic rate limiting to avoid overwhelming the downstream service
