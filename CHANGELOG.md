@@ -243,3 +243,6 @@
 
 ## 2020-02-20
 - Clean up the test fixtures and move shared data to a single file
+
+## 2020-02-28
+- Bump the tool version and update the pre-commit hook config
