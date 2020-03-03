@@ -249,3 +249,6 @@
 
 ## 2020-02-28
 - Implement request ID propagation for better tracing across services
+
+## 2020-03-03
+- Refactor the parser to use a proper state machine instead of regex
