@@ -252,3 +252,6 @@
 
 ## 2020-03-03
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2020-03-03
+- Remove the unused parameter that was left from an old refactor
