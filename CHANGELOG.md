@@ -255,3 +255,6 @@
 
 ## 2020-03-03
 - Remove the unused parameter that was left from an old refactor
+
+## 2020-03-05
+- Bump the library version and pin the dependency in requirements
