@@ -162,3 +162,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Add integration test that covers the full flow from request to response
+
+# Simplify the build script by using the same steps for dev and prod

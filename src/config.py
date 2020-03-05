@@ -182,3 +182,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Update the license file and add the new third-party notices
